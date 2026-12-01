@@ -12,7 +12,7 @@ Background on the foundation, Dr. Anwar and Eng. Muammal, plus the editorial rul
 | Branch | `claude/funny-dijkstra-kli201` (also the repo's default branch) | `react-website` only |
 | Stack | Plain HTML, CSS, JavaScript. No build step. | Vite, React 18, React Router |
 | Forms | None | Five forms and a submission endpoint |
-| Status | **Live** at `https://wafi.halyoon.com` | Built and tested, not deployed |
+| Status | The earlier version, kept as a fallback | **Live** at `https://wafi.halyoon.com` since 1 December 2026. Fully static, no database. |
 
 The `react-website` branch contains both versions. Until the React site replaces the live one, a content change (a new activity, a text fix) has to be made in both places.
 
@@ -77,7 +77,7 @@ Routes: `/`, `/activities`, `/activities/<slug>`, `/services`, `/services/<form>
 
 Hosting is Cloudflare Pages in the Halyoon account, connected to this GitHub repo. A push to the deployed branch redeploys automatically.
 
-**Live static site:** branch `claude/funny-dijkstra-kli201`, no build command, output directory `/`, custom domain `wafi.halyoon.com`.
+**Static site (earlier version):** branch `claude/funny-dijkstra-kli201`, no build command, output directory `/`. No longer on the custom domain.
 
 **React site (not yet deployed):**
 
