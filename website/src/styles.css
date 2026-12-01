@@ -329,3 +329,6 @@ blockquote { margin: 1.4em 0 0; padding-inline-start: 20px; border-inline-start:
 .done__ref b { color: var(--indigo); }
 @media (max-width: 900px) { .services { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 600px) { .services { grid-template-columns: 1fr; } .formcard__head, .formcard__body { padding-inline: 20px; } }
+.card--link { text-decoration: none; color: inherit; transition: border-color .15s, transform .15s; }
+.card--link:hover { border-color: var(--indigo); transform: translateY(-3px); }
+.card__more { margin-top: auto; padding-top: 6px; font-weight: 600; font-size: .9rem; color: var(--indigo); text-decoration: underline; }

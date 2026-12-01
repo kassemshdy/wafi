@@ -49,13 +49,14 @@ export default function Home() {
           <h2>{t(c.programs.title)}</h2>
           <div className="cards">
             {c.programs.cards.map((card) => (
-              <article className="card" key={card.h.en}>
+              <Link className="card card--link" key={card.h.en} to={card.to}>
                 <Img img={card.img} />
                 <div className="card__body">
                   <h3>{t(card.h)}</h3>
                   {card.p.map((p) => <p key={p.en}>{t(p)}</p>)}
+                  <span className="card__more">{t({ ar: 'اقرأ المزيد', en: 'Read more' })}</span>
                 </div>
-              </article>
+              </Link>
             ))}
           </div>
         </div>
