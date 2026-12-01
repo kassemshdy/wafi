@@ -131,7 +131,7 @@ Facebook mirrors Instagram from July 2026 onward, with one post not on Instagram
 
 ## How the website uses this
 
-There are two linked sites. `index.html` is the foundation's: mission, five programme areas, leadership, partners, foundation news and contact. `dr-anwar.html` is her personal site and leads with the humanitarian and civic programmes. The mission and values wording on the foundation page is drawn from the language of her posts, not from an official charter, so the client should confirm it **(unverified)**. Editorial choices made in the first version:
+It is one site on a single page (`index.html`): the foundation's mission, six programme areas, a section on Dr. Anwar as president, her father's legacy, partners, a dated activity list, a gallery and contact. The mission and values wording on the foundation page is drawn from the language of her posts, not from an official charter, so the client should confirm it **(unverified)**. Editorial choices made in the first version:
 
 - **Included:** biography, the foundation, six programme areas, a dated activity list linking to the original posts, her father's legacy, a photo gallery, contact links.
 - **Stated factually:** her role with the Zainabiyat mobilisation under the Popular Mobilisation Commission.

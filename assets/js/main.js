@@ -14,19 +14,19 @@
     { d: '2026-11-27', id: 'DgPA5SaAT1q',
       ar: ['زيارة مستشفى الرشاد للأمراض النفسية', 'الاطلاع على أوضاع النزيلات والخدمات الطبية والنفسية والاجتماعية المقدمة لهن ضمن مبادرة «أمان».', 'بغداد'],
       en: ['Visit to Al-Rashad Psychiatric Hospital', 'Reviewing conditions and services for women patients as part of the “Aman” initiative.', 'Baghdad'] },
-    { d: '2026-11-26', id: 'DgNKm1MRmUB', f: 1,
+    { d: '2026-11-26', id: 'DgNKm1MRmUB',
       ar: ['المشاركة في مبادرة «أمان» لرئاسة الجمهورية', 'زيارات ميدانية للمدارس تزامناً مع حملة الـ16 يوماً لمناهضة العنف ضد المرأة.', 'بغداد'],
       en: ['Joining the Presidency’s “Aman” initiative', 'School visits during the 16 Days of Activism against violence against women.', 'Baghdad'] },
-    { d: '2026-11-18', id: 'Df4owpeqnlN', f: 1,
+    { d: '2026-11-18', id: 'Df4owpeqnlN',
       ar: ['مهرجان «مبدعات من أرض دجلة والفرات»', 'نائب رئيس المؤسسة المهندس مؤمل ماجد الجبوري يشارك في المهرجان الذي أقامه قسم شؤون المرأة في وزارة الشباب والرياضة ويكرّم عدداً من المبدعات.', 'بغداد'],
       en: ['“Creative Women of the Tigris and Euphrates” festival', 'Vice-president Eng. Muammal Majid al-Jubouri takes part in the Ministry of Youth and Sports festival and honours creative women.', 'Baghdad'] },
-    { d: '2026-10-04', url: 'https://www.facebook.com/reel/1002906849521628/', f: 1,
+    { d: '2026-10-04', url: 'https://www.facebook.com/reel/1002906849521628/',
       ar: ['كسوة مدرسية لأبناء الشهداء', 'توزيع الكسوة المدرسية والمستلزمات الدراسية على أبناء شهداء العراق دعماً لعوائلهم.', 'بغداد'],
       en: ['School clothing for children of the fallen', 'Distributing school uniforms and supplies to the children of Iraq’s fallen, in support of their families.', 'Baghdad'] },
     { d: '2026-09-19', id: 'DdeiW2_AxER',
       ar: ['عودة روضة مريم الأهلية', 'الروضة تعود إلى العمل بحلّة جديدة بعد غياب دام أكثر من خمس سنوات.', 'بغداد – الكريعات'],
       en: ['Maryam Private Kindergarten reopens', 'The kindergarten returns with a new look after more than five years.', 'Al-Kuraiat, Baghdad'] },
-    { d: '2026-09-10', id: 'DdHnfgWxSfs', f: 1,
+    { d: '2026-09-10', id: 'DdHnfgWxSfs',
       ar: ['أمسية مع أطفال دار الطفل العراقي', 'مشاركة الأطفال الأيتام ليلة استذكار، والتأكيد على مساندتهم نفسياً وإنسانياً.', 'بغداد'],
       en: ['An evening with the Iraqi Child Home', 'Sharing a night of remembrance with orphaned children and stressing psychological and human support.', 'Baghdad'] },
     { d: '2026-08-10', id: 'Db3XIHmF9-J',
@@ -38,16 +38,16 @@
     { d: '2026-07-23', id: 'DbI2Tr-uotr',
       ar: ['جولة في منفذ الشلامجة الحدودي', 'تفقد حركة دخول الزائرين وسير الإجراءات الأمنية والخدمية.', 'البصرة'],
       en: ['Tour of the Shalamcheh border crossing', 'Inspecting pilgrim arrivals and the security and service arrangements.', 'Basra'] },
-    { d: '2026-06-04', id: 'DZKmAcQhaKf', f: 1,
+    { d: '2026-06-04', id: 'DZKmAcQhaKf',
       ar: ['عيد الغدير مع الأيتام', 'مشاركة أطفال دار الطفل العراقي احتفالهم بالعيد في أجواء من الفرح والمحبة.', 'بغداد'],
       en: ['Eid al-Ghadir with orphaned children', 'Celebrating with the children of the Iraqi Child Home.', 'Baghdad'] },
-    { d: '2026-03-22', id: 'DWLZdnqtByL', f: 1,
+    { d: '2026-03-22', id: 'DWLZdnqtByL',
       ar: ['البرنامج الرمضاني السنوي', 'مأدبة إفطار جماعي وتوزيع كسوة العيد على الأطفال الأيتام بمشاركة الداعمين والمتطوعين.', 'بغداد – الكريعات'],
       en: ['Annual Ramadan programme', 'Shared iftar and Eid clothing for orphaned children, with supporters and volunteers.', 'Al-Kuraiat, Baghdad'] },
-    { d: '2026-03-09', id: 'DVqg1LVDNM6', f: 1,
+    { d: '2026-03-09', id: 'DVqg1LVDNM6',
       ar: ['إطلاق برنامج «لا للمخدرات نعم للحياة»', 'برنامج توعوي بالتعاون مع المديرية العامة لشؤون المخدرات والمؤثرات العقلية.', 'بغداد'],
       en: ['Launch of “No to drugs, yes to life”', 'Awareness programme with the General Directorate for Narcotics Affairs.', 'Baghdad'] },
-    { d: '2026-02-25', id: 'DVMM6t1gGbY', f: 1,
+    { d: '2026-02-25', id: 'DVMM6t1gGbY',
       ar: ['انطلاق تجمع صُنّاع الأثر', 'مبادرة مجتمعية لتوحيد الجهود التطوعية وترسيخ التكافل والتضامن.', 'بغداد'],
       en: ['Sunnaa al-Athar launched', 'A community initiative to unite volunteer efforts and strengthen solidarity.', 'Baghdad'] },
     { d: '2025-05-21', id: 'DJ604Csoh7l',
@@ -76,9 +76,8 @@
   function renderTimeline() {
     var list = document.getElementById('timeline');
     if (!list) return;
-    var only = list.getAttribute('data-filter') === 'foundation';
     list.textContent = '';
-    ACTIVITIES.filter(function (a) { return !only || a.f; }).forEach(function (a) {
+    ACTIVITIES.forEach(function (a) {
       var t = a[lang];
       var li = el('li');
       var time = el('time', '', fmtDate(a.d));
