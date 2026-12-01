@@ -1,0 +1,590 @@
+{
+ "hero": {
+  "eyebrow": {
+   "ar": "منظمة غير حكومية · بغداد، العراق",
+   "en": "Non-governmental organisation · Baghdad, Iraq"
+  },
+  "title": {
+   "ar": "مؤسسة وافي لحقوق الإنسان والتنمية المستدامة",
+   "en": "Wafi Foundation for Human Rights and Sustainable Development"
+  },
+  "lead": {
+   "ar": "نخدم الإنسان ونصون كرامته: نرعى الأيتام، ونحمي المرأة، ونقي الشباب آفة المخدرات، ونجمع المتطوعين لصناعة أثرٍ مستدام.",
+   "en": "We serve people and safeguard their dignity: caring for orphans, protecting women, keeping young people away from drugs, and bringing volunteers together for lasting impact."
+  },
+  "cta": [
+   {
+    "ar": "برامجنا",
+    "en": "Our programmes"
+   },
+   {
+    "ar": "اعمل معنا",
+    "en": "Work with us"
+   }
+  ],
+  "facts": [
+   {
+    "n": "+500",
+    "t": {
+     "ar": "عائلة في مأدبة إفطار رمضانية واحدة",
+     "en": "families hosted at one Ramadan iftar"
+    }
+   },
+   {
+    "n": "6",
+    "t": {
+     "ar": "مجالات عمل",
+     "en": "programme areas"
+    }
+   },
+   {
+    "n": "7",
+    "t": {
+     "ar": "محافظات شملتها الجولات الميدانية",
+     "en": "governorates reached by field visits"
+    }
+   }
+  ]
+ },
+ "mission": {
+  "kicker": {
+   "ar": "رسالتنا",
+   "en": "Mission"
+  },
+  "title": {
+   "ar": "خدمة الإنسان مسؤولية ورسالة",
+   "en": "Serving people is a responsibility and a mission"
+  },
+  "text": {
+   "ar": "تعمل وافي مع الفئات الأكثر حاجة إلى السند ومع المؤسسات القادرة على تغيير واقعها. نجمع بين الرعاية المباشرة والتوعية، بالشراكة مع الجهات الحكومية والفرق التطوعية.",
+   "en": "Wafi works with the people who most need support and with the institutions that can change their situation. We combine direct care with awareness work, and we do it in partnership with government bodies and volunteer groups."
+  },
+  "pillars": [
+   {
+    "h": {
+     "ar": "الكرامة",
+     "en": "Dignity"
+    },
+    "p": {
+     "ar": "ننطلق في كل برنامج من صون كرامة الإنسان وحقوقه، ولا سيما الفئات الأكثر هشاشة.",
+     "en": "Every programme starts from the same point: protecting human dignity and rights, especially for the most vulnerable."
+    }
+   },
+   {
+    "h": {
+     "ar": "التكافل",
+     "en": "Solidarity"
+    },
+    "p": {
+     "ar": "نقف إلى جانب الأيتام والأسر المحتاجة حتى يشعروا أن المجتمع كله عائلتهم.",
+     "en": "We stand beside orphans and families in need so that they feel the whole community is their family."
+    }
+   },
+   {
+    "h": {
+     "ar": "الأثر المستدام",
+     "en": "Lasting impact"
+    },
+    "p": {
+     "ar": "نحوّل الجهد التطوعي إلى عمل مؤسسي منظم ومسؤول بأهداف واضحة.",
+     "en": "We organise volunteer effort into structured, accountable work with clear goals."
+    }
+   }
+  ]
+ },
+ "programs": {
+  "kicker": {
+   "ar": "البرامج",
+   "en": "Programmes"
+  },
+  "title": {
+   "ar": "ماذا نعمل",
+   "en": "What we do"
+  },
+  "cards": [
+   {
+    "img": {
+     "src": "/img/ramadan.jpg",
+     "w": 640,
+     "h": 356,
+     "alt": "دار الطفل العراقي للأيتام خلال البرنامج الرمضاني"
+    },
+    "h": {
+     "ar": "رعاية الأيتام",
+     "en": "Orphan care"
+    },
+    "p": [
+     {
+      "ar": "برنامج رمضاني سنوي يتضمن إفطاراً جماعياً وكسوة العيد، ونشاطات على مدار العام مع أطفال دار الطفل العراقي للأيتام.",
+      "en": "An annual Ramadan programme of shared iftar and Eid clothing, and year-round activities with the children of the Iraqi Child Home for Orphans."
+     }
+    ]
+   },
+   {
+    "img": {
+     "src": "/img/drugs.jpg",
+     "w": 640,
+     "h": 360,
+     "alt": "مركز صحي لتأهيل مدمني ومتعاطي المخدرات"
+    },
+    "h": {
+     "ar": "لا للمخدرات.. نعم للحياة",
+     "en": "No to drugs, yes to life"
+    },
+    "p": [
+     {
+      "ar": "برنامج توعوي بالتعاون مع المديرية العامة لشؤون المخدرات والمؤثرات العقلية لحماية الشباب والأسر من الإدمان.",
+      "en": "An awareness programme with the General Directorate for Narcotics and Psychotropic Substances Affairs to protect young people and families from addiction."
+     }
+    ]
+   },
+   {
+    "img": {
+     "src": "/img/aman2.jpg",
+     "w": 720,
+     "h": 1280,
+     "alt": "زيارة مدرسية ضمن مبادرة أمان"
+    },
+    "h": {
+     "ar": "حماية المرأة وتمكينها",
+     "en": "Protecting and empowering women"
+    },
+    "p": [
+     {
+      "ar": "تشارك رئيس المؤسسة في مبادرة «أمان» لرئاسة الجمهورية لمناهضة العنف ضد المرأة، وتدعم المؤسسة الفعاليات التي تعزز حضور المرأة في العمل والحياة العامة.",
+      "en": "Our president takes part in the Presidency’s “Aman” initiative against violence against women, and the foundation supports events that promote women in work and public life."
+     }
+    ]
+   },
+   {
+    "img": {
+     "src": "/img/athar.jpg",
+     "w": 640,
+     "h": 360,
+     "alt": "مأدبة إفطار أقامها تجمع صناع الأثر"
+    },
+    "h": {
+     "ar": "تجمع صُنّاع الأثر",
+     "en": "Sunnaa al-Athar volunteers"
+    },
+    "p": [
+     {
+      "ar": "مبادرة مجتمعية انطلقت في شباط 2026 لتوحيد الجهود التطوعية. أقامت في رمضان مأدبة إفطار لأكثر من 500 عائلة.",
+      "en": "A community initiative launched in February 2026 to unite volunteer efforts. Its Ramadan iftar hosted more than 500 families."
+     }
+    ]
+   },
+   {
+    "img": {
+     "src": "/img/families.jpg",
+     "w": 1400,
+     "h": 1050,
+     "alt": "زيارة إحدى عوائل الشهداء في البصرة"
+    },
+    "h": {
+     "ar": "عوائل الشهداء",
+     "en": "Families of the fallen"
+    },
+    "p": [
+     {
+      "ar": "زيارات ميدانية لمتابعة احتياجات العوائل، وتوزيع الكسوة المدرسية والمستلزمات الدراسية على أبناء شهداء العراق.",
+      "en": "Home visits to follow up on families’ needs, and school uniforms and supplies for the children of Iraq’s fallen."
+     }
+    ]
+   },
+   {
+    "img": {
+     "src": "/img/kg.jpg",
+     "w": 1400,
+     "h": 731,
+     "alt": "روضة مريم الأهلية"
+    },
+    "h": {
+     "ar": "التربية والدمج",
+     "en": "Education and inclusion"
+    },
+    "p": [
+     {
+      "ar": "عادت روضة مريم الأهلية في الكريعات إلى العمل عام 2026 بعد غياب تجاوز خمس سنوات، وتدعم المؤسسة مبادرات مجانية مثل تعليم السباحة لأطفال متلازمة داون.",
+      "en": "Maryam Private Kindergarten in Al-Kuraiat reopened in 2026 after more than five years, and the foundation backs free initiatives such as swimming lessons for children with Down syndrome."
+     }
+    ]
+   }
+  ]
+ },
+ "about": {
+  "img": {
+   "src": "/img/portrait.jpg",
+   "w": 1050,
+   "h": 1400,
+   "alt": "الدكتورة أنوار علي فكري"
+  },
+  "kicker": {
+   "ar": "رئيس المؤسسة",
+   "en": "President"
+  },
+  "title": {
+   "ar": "د. أنوار علي فكري",
+   "en": "Dr. Anwar Ali Fikry"
+  },
+  "p": [
+   {
+    "ar": "رئيس المؤسسة",
+    "en": "President"
+   },
+   {
+    "ar": "الدكتورة أنوار علي فكري حسن النجار رئيس مؤسسة وافي لحقوق الإنسان والتنمية المستدامة، وهي منظمة غير حكومية مقرها بغداد، وعضو مجلس محافظة بغداد سابقاً.",
+    "en": "Dr. Anwar Ali Fikry Hassan al-Najjar is the president of the Wafi Foundation for Human Rights and Sustainable Development, a non-governmental organisation based in Baghdad, and a former member of the Baghdad Provincial Council."
+   },
+   {
+    "ar": "يتركّز عملها على الفئات الأكثر حاجة إلى السند: الأيتام، والنساء المحتاجات إلى الحماية، وعوائل الشهداء، والشباب المهدَّدين بآفة المخدرات. وتقضي جلّ وقتها في الميدان، من البصرة وكربلاء إلى صلاح الدين والسليمانية.",
+    "en": "Her work centres on the people who most need support: orphaned children, women in need of protection, families of the fallen, and young people at risk from drugs. She spends much of her time in the field, from Basra and Karbala to Salah al-Din and Sulaymaniyah."
+   },
+   {
+    "ar": "وتتولى كذلك مسؤولية التعبئة الزينبية التابعة لهيئة الحشد الشعبي، المعنية بتنظيم المتطوعات لخدمة الزائرين في المناسبات الدينية الكبرى.",
+    "en": "She also leads the Zainabiyat volunteer mobilisation of the Popular Mobilisation Commission, which organises women volunteers serving pilgrims during major religious visits."
+   }
+  ],
+  "roles": [
+   {
+    "ar": "عضو مجلس محافظة بغداد سابقاً",
+    "en": "Former member, Baghdad Provincial Council"
+   },
+   {
+    "ar": "مشاركة في مبادرة «أمان» لرئاسة الجمهورية",
+    "en": "Participant, presidential “Aman” initiative"
+   }
+  ],
+  "vp": [
+   {
+    "ar": "نائب رئيس المؤسسة:",
+    "en": "Vice-president of the foundation:"
+   },
+   {
+    "ar": "المهندس مؤمل ماجد الجبوري",
+    "en": "Eng. Muammal Majid al-Jubouri"
+   }
+  ]
+ },
+ "legacy": {
+  "img": {
+   "src": "/img/father.jpg",
+   "w": 1264,
+   "h": 1389,
+   "alt": "الدكتورة أنوار علي فكري ووالدها الفريق الركن الدكتور علي فكري"
+  },
+  "kicker": {
+   "ar": "الإرث",
+   "en": "Legacy"
+  },
+  "title": {
+   "ar": "على درب الوالد",
+   "en": "Her father’s path"
+  },
+  "p": {
+   "ar": "الدكتورة أنوار ابنة القائد الراحل الفريق الركن الدكتور علي فكري النجار، الذي رحل في آب 2015. وترى في عملها العام امتداداً لرسالته.",
+   "en": "Dr. Anwar is the daughter of the late Staff Lieutenant General Dr. Ali Fikry al-Najjar, who died in August 2015. She describes her public work as the continuation of his message."
+  },
+  "quote": {
+   "ar": "«عهداً يا والدي الحبيب أن أسير على ما سرت عليه، وأكمل رسالتك بما تحمل من مبادئ وقيم، وأن أكون صلبةً مدافعةً عن الحقوق.»",
+   "en": "“A pledge, my dear father: to walk the path you walked, to complete your mission with its principles and values, and to stand firm in defending people’s rights.”"
+  }
+ },
+ "partners": {
+  "kicker": {
+   "ar": "الشركاء",
+   "en": "Partners"
+  },
+  "title": {
+   "ar": "مع من نعمل",
+   "en": "Who we work with"
+  },
+  "items": [
+   {
+    "b": {
+     "ar": "المديرية العامة لشؤون المخدرات والمؤثرات العقلية",
+     "en": "General Directorate for Narcotics and Psychotropic Substances Affairs"
+    },
+    "s": {
+     "ar": "برنامج التوعية بمخاطر المخدرات",
+     "en": "Anti-drugs awareness programme"
+    }
+   },
+   {
+    "b": {
+     "ar": "دار الطفل العراقي للأيتام",
+     "en": "Iraqi Child Home for Orphans"
+    },
+    "s": {
+     "ar": "رعاية الأيتام والبرامج الموسمية",
+     "en": "Orphan care and seasonal programmes"
+    }
+   },
+   {
+    "b": {
+     "ar": "دائرة شؤون المرأة في رئاسة الجمهورية",
+     "en": "Women’s Affairs Department, Presidency of the Republic"
+    },
+    "s": {
+     "ar": "مبادرة «أمان»",
+     "en": "“Aman” initiative"
+    }
+   },
+   {
+    "b": {
+     "ar": "وزارة الشباب والرياضة",
+     "en": "Ministry of Youth and Sports"
+    },
+    "s": {
+     "ar": "مهرجان «مبدعات من أرض دجلة والفرات»",
+     "en": "Women’s festival, 2026"
+    }
+   },
+   {
+    "b": {
+     "ar": "تجمع صُنّاع الأثر",
+     "en": "Sunnaa al-Athar"
+    },
+    "s": {
+     "ar": "تجمع تطوعي",
+     "en": "Volunteer collective"
+    }
+   },
+   {
+    "b": {
+     "ar": "مؤسسة شذرات الرافدين للتنمية المستدامة",
+     "en": "Shatharat al-Rafidain Foundation for Sustainable Development"
+    },
+    "s": {
+     "ar": "مأدبة إفطار الأيتام والمتعففين",
+     "en": "Iftar for orphans and families in need"
+    }
+   }
+  ]
+ },
+ "activity": {
+  "kicker": {
+   "ar": "النشاطات",
+   "en": "Activities"
+  },
+  "title": {
+   "ar": "آخر الأخبار والنشاطات الميدانية",
+   "en": "Latest news and field work"
+  },
+  "all": {
+   "ar": "كل النشاطات",
+   "en": "All activities"
+  }
+ },
+ "gallery": {
+  "kicker": {
+   "ar": "المعرض",
+   "en": "Gallery"
+  },
+  "title": {
+   "ar": "من الميدان",
+   "en": "From the field"
+  },
+  "figs": [
+   {
+    "img": {
+     "src": "/img/tribes.jpg",
+     "w": 1400,
+     "h": 933,
+     "alt": ""
+    },
+    "cls": "g g--wide",
+    "cap": {
+     "ar": "المؤتمر العشائري، السليمانية، آب 2026",
+     "en": "Tribal conference, Sulaymaniyah, August 2026"
+    }
+   },
+   {
+    "img": {
+     "src": "/img/seminar.jpg",
+     "w": 853,
+     "h": 568,
+     "alt": ""
+    },
+    "cls": "g",
+    "cap": {
+     "ar": "ندوة حوارية، بغداد، 2025",
+     "en": "Dialogue seminar, Baghdad, 2025"
+    }
+   },
+   {
+    "img": {
+     "src": "/img/aman3.jpg",
+     "w": 1400,
+     "h": 932,
+     "alt": ""
+    },
+    "cls": "g",
+    "cap": {
+     "ar": "حملة «أمان»، صلاح الدين",
+     "en": "“Aman” campaign, Salah al-Din"
+    }
+   },
+   {
+    "img": {
+     "src": "/img/aman2.jpg",
+     "w": 720,
+     "h": 1280,
+     "alt": ""
+    },
+    "cls": "g g--tall",
+    "cap": {
+     "ar": "زيارة مدرسية ضمن مبادرة «أمان»",
+     "en": "School visit, “Aman” initiative"
+    }
+   },
+   {
+    "img": {
+     "src": "/img/tribes2.jpg",
+     "w": 1400,
+     "h": 933,
+     "alt": ""
+    },
+    "cls": "g",
+    "cap": {
+     "ar": "السليمانية",
+     "en": "Sulaymaniyah"
+    }
+   },
+   {
+    "img": {
+     "src": "/img/tikrit.jpg",
+     "w": 788,
+     "h": 1400,
+     "alt": ""
+    },
+    "cls": "g g--tall",
+    "cap": {
+     "ar": "جامعة تكريت",
+     "en": "Tikrit University"
+    }
+   },
+   {
+    "img": {
+     "src": "/img/seminar2.jpg",
+     "w": 853,
+     "h": 568,
+     "alt": ""
+    },
+    "cls": "g",
+    "cap": {
+     "ar": "بغداد",
+     "en": "Baghdad"
+    }
+   },
+   {
+    "img": {
+     "src": "/img/karbala.jpg",
+     "w": 788,
+     "h": 1400,
+     "alt": ""
+    },
+    "cls": "g g--tall",
+    "cap": {
+     "ar": "خدمة زوار الأربعين، كربلاء",
+     "en": "Arbaeen service, Karbala"
+    }
+   }
+  ]
+ },
+ "join": {
+  "title": {
+   "ar": "تطوّع أو كن شريكاً",
+   "en": "Volunteer or partner with us"
+  },
+  "p": {
+   "ar": "ضع وقتك أو خبرتك أو مؤسستك في خدمة برنامج يحتاج إليها.",
+   "en": "Bring your time, skills or organisation to a programme that needs them."
+  },
+  "btn": {
+   "ar": "تواصل مع المؤسسة",
+   "en": "Contact the foundation"
+  }
+ },
+ "contact": {
+  "kicker": {
+   "ar": "تواصل",
+   "en": "Contact"
+  },
+  "title": {
+   "ar": "تواصل معنا",
+   "en": "Get in touch"
+  },
+  "p": {
+   "ar": "للشراكات والتطوع والاستفسارات الإعلامية، تواصلوا مع المؤسسة عبر قنواتها الرسمية.",
+   "en": "For partnerships, volunteering and media enquiries, reach the foundation through its official channels."
+  },
+  "rows": [
+   {
+    "k": {
+     "ar": "المقر",
+     "en": "Headquarters"
+    },
+    "v": {
+     "ar": "بغداد – الكريعات، العراق",
+     "en": "Al-Kuraiat, Baghdad, Iraq"
+    },
+    "href": null
+   },
+   {
+    "k": {
+     "ar": "إنستغرام",
+     "en": "Instagram"
+    },
+    "v": {
+     "ar": "@dr_anwar_ali_fikry",
+     "en": "@dr_anwar_ali_fikry"
+    },
+    "href": "https://www.instagram.com/dr_anwar_ali_fikry/"
+   },
+   {
+    "k": {
+     "ar": "فيسبوك",
+     "en": "Facebook"
+    },
+    "v": {
+     "ar": "d.anwar.ly.fkry",
+     "en": "d.anwar.ly.fkry"
+    },
+    "href": "https://www.facebook.com/d.anwar.ly.fkry/"
+   }
+  ]
+ },
+ "brand": [
+  {
+   "ar": "مؤسسة وافي",
+   "en": "Wafi Foundation"
+  },
+  {
+   "ar": "لحقوق الإنسان والتنمية المستدامة",
+   "en": "Human Rights and Sustainable Development"
+  }
+ ],
+ "footer": {
+  "ar": "© 2026 مؤسسة وافي لحقوق الإنسان والتنمية المستدامة. جميع الحقوق محفوظة.",
+  "en": "© 2026 Wafi Foundation for Human Rights and Sustainable Development. All rights reserved."
+ },
+ "skip": {
+  "ar": "تخطَّ إلى المحتوى",
+  "en": "Skip to content"
+ },
+ "list": {
+  "kicker": {
+   "ar": "النشاطات",
+   "en": "Activities"
+  },
+  "title": {
+   "ar": "الأخبار والنشاطات الميدانية",
+   "en": "News and field work"
+  },
+  "p": {
+   "ar": "نشاطات مؤسسة وافي ورئيسها الدكتورة أنوار علي فكري، كما نُشرت على الحسابات الرسمية في إنستغرام وفيسبوك.",
+   "en": "Activities of the Wafi Foundation and its president, Dr. Anwar Ali Fikry, as published on the official Instagram and Facebook accounts."
+  }
+ }
+}

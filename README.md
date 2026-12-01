@@ -19,3 +19,7 @@ python3 -m http.server 8000
 - `docs/share/`: PDFs to share with Dr. Anwar and the foundation.
 
 To add an activity, add an entry at the top of the list in `assets/js/activities.js` and put its images in `assets/img/posts/`.
+
+## React version
+
+A React rebuild of the site, with working forms, is in `website/`. See `website/README.md`.

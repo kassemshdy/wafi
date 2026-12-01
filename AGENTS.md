@@ -163,6 +163,8 @@ Plain HTML, CSS and JavaScript. No framework and no build step. Arabic and right
 | `docs/share/` | Proposal PDFs for Dr. Anwar and the foundation |
 | `docs/dataset_*.json` | Raw Instagram and Facebook exports |
 
+**React version.** `website/` holds a React (Vite) rebuild of the same site with five forms (contact, volunteer, partnership, help request, session registration) and a Cloudflare Pages Function that stores submissions in D1. It is on the `react-website` branch and not yet the live site. See `website/README.md`.
+
 **Bilingual text.** Arabic is in the HTML. English goes in a `data-en` attribute on the same element, and the element must contain text only, no child tags.
 
 **Adding an activity.** Add an object at the top of the list in `assets/js/activities.js`:
