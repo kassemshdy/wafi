@@ -64,7 +64,7 @@ npm run build
 | `src/data/site.json` | Where form messages go: `whatsapp`, `email`, Instagram and Facebook links |
 | `src/forms.js` | Checks a form entry and turns it into an Arabic message |
 | `src/pages/` | `Home`, `Activities`, `Activity`, `Services`, `FormPage`, `NotFound` |
-| `src/components/` | `Layout` (header, footer, contact band), `PostCard`, `AskWafi` (the bottom bar with prepared answers; keyword matching, no AI model) |
+| `src/components/` | `Layout` (header, footer, contact band), `PostCard`, `AskWafi` (the bottom bar that opens a full-page sheet of prepared answers; keyword matching, no AI model) |
 | `src/i18n.jsx` | Language context: `useLang()` gives `t({ar, en})`, `lang`, `toggle` |
 | `src/styles.css` | Styles, copied from the static site plus the form styles |
 | `scripts/share-pages.mjs` | Runs after the build: writes an HTML file per activity and inner page with its own title, description and share image |
