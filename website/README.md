@@ -35,9 +35,13 @@ Edit these on GitHub and push; the site rebuilds itself.
 | `content.json` | All home-page text, in Arabic and English |
 | `activities.json` | The activities, newest first |
 | `forms.json` | The five forms: their fields, labels and options |
-| `site.json` | Where form messages go: `whatsapp`, `email`, and the Instagram and Facebook links |
+| `site.json` | The site's address (`url`), where form messages go (`whatsapp`, `email`), and the Instagram and Facebook links |
 
 Photos are in `public/img/`.
+
+## Share previews
+
+`npm run build` also runs `scripts/share-pages.mjs`. It writes one HTML file per activity and per inner page into `dist/`, each with its own title, description and share image, so a link pasted into WhatsApp, Facebook or X shows that activity's photo and headline. The share image is the activity's first photo. The site's address for these links is `url` in `src/data/site.json`; change it there when the site moves to its own domain.
 
 ## How the forms work
 
