@@ -35,6 +35,7 @@ Edit these on GitHub and push; the site rebuilds itself.
 | `content.json` | All home-page text, in Arabic and English |
 | `activities.json` | The activities, newest first |
 | `forms.json` | The five forms: their fields, labels and options |
+| `faq.json` | The "Ask Wafi" questions and their ready answers |
 | `site.json` | The site's address (`url`), where form messages go (`whatsapp`, `email`), and the Instagram and Facebook links |
 
 Photos are in `public/img/`.
@@ -42,6 +43,12 @@ Photos are in `public/img/`.
 ## Share previews
 
 `npm run build` also runs `scripts/share-pages.mjs`. It writes one HTML file per activity and per inner page into `dist/`, each with its own title, description and share image, so a link pasted into WhatsApp, Facebook or X shows that activity's photo and headline. The share image is the activity's first photo. The site's address for these links is `url` in `src/data/site.json`; change it there when the site moves to its own domain.
+
+## Ask Wafi
+
+A bar fixed to the bottom of every page. It opens a panel with suggested questions and shows a prepared answer for each. A typed question is matched against the prepared ones by keyword; if nothing matches, the visitor is told there is no ready answer and pointed to the contact form.
+
+It is not an AI model: every answer is written in advance in `src/data/faq.json`, nothing is generated and nothing is sent anywhere. To add a question, add an entry with `q`, `a` (both in Arabic and English), a `link`, and `keys`: the words people might type for it.
 
 ## How the forms work
 

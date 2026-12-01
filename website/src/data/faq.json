@@ -1,0 +1,249 @@
+[
+  {
+    "id": "what",
+    "q": {
+      "ar": "ما هي مؤسسة وافي؟",
+      "en": "What is the Wafi Foundation?"
+    },
+    "a": {
+      "ar": "مؤسسة وافي لحقوق الإنسان والتنمية المستدامة منظمة غير حكومية مقرها بغداد – الكريعات. تعمل على رعاية الأيتام، وحماية المرأة وتمكينها، والتوعية بمخاطر المخدرات، ودعم العمل التطوعي.",
+      "en": "The Wafi Foundation for Human Rights and Sustainable Development is a non-governmental organisation based in Al-Kuraiat, Baghdad. It works on orphan care, protecting and empowering women, drug awareness and volunteering."
+    },
+    "link": {
+      "to": "/#mission",
+      "label": {
+        "ar": "رسالتنا",
+        "en": "Our mission"
+      }
+    },
+    "keys": "وافي المؤسسة تعريف من انتم نبذة منظمة wafi foundation about who"
+  },
+  {
+    "id": "programs",
+    "q": {
+      "ar": "ما برامج المؤسسة؟",
+      "en": "What are the foundation’s programmes?"
+    },
+    "a": {
+      "ar": "ستة مجالات: رعاية الأيتام، برنامج «لا للمخدرات نعم للحياة»، حماية المرأة وتمكينها، تجمع صُنّاع الأثر التطوعي، دعم عوائل الشهداء، والتربية والدمج.",
+      "en": "Six areas: orphan care, the “No to drugs, yes to life” programme, protecting and empowering women, the Sunnaa al-Athar volunteers, support for families of the fallen, and education and inclusion."
+    },
+    "link": {
+      "to": "/#programs",
+      "label": {
+        "ar": "عرض البرامج",
+        "en": "See the programmes"
+      }
+    },
+    "keys": "برامج مجالات عمل نشاط خدمات ماذا تعملون programmes programs work"
+  },
+  {
+    "id": "volunteer",
+    "q": {
+      "ar": "كيف أتطوع مع المؤسسة؟",
+      "en": "How can I volunteer?"
+    },
+    "a": {
+      "ar": "املأ استمارة التطوع واختر مهاراتك وأوقات تفرغك، ثم أرسلها إلى المؤسسة. التطوع يكون ضمن تجمع صُنّاع الأثر.",
+      "en": "Fill in the volunteer form with your skills and availability, then send it to the foundation. Volunteering is through the Sunnaa al-Athar collective."
+    },
+    "link": {
+      "to": "/services/volunteer",
+      "label": {
+        "ar": "استمارة التطوع",
+        "en": "Volunteer form"
+      }
+    },
+    "keys": "تطوع متطوع اتطوع انضم مشاركة volunteer join اتطوع نتطوع"
+  },
+  {
+    "id": "help",
+    "q": {
+      "ar": "كيف أطلب مساعدة؟",
+      "en": "How do I request help?"
+    },
+    "a": {
+      "ar": "نموذج طلب المساعدة مخصص لأولياء الأيتام والعوائل المحتاجة. املأه وأرسله إلى المؤسسة، وتُدرس الطلبات بسرّية. في الحالات الطارئة يُرجى الاتصال بالجهات المختصة مباشرة.",
+      "en": "The help request form is for orphans’ guardians and families in need. Fill it in and send it to the foundation; requests are handled in confidence. In an emergency, contact the authorities directly."
+    },
+    "link": {
+      "to": "/services/help",
+      "label": {
+        "ar": "طلب مساعدة",
+        "en": "Request help"
+      }
+    },
+    "keys": "مساعدة مناشدة محتاج يتيم ايتام كفالة كسوة عائلة اطلب help request need orphan محتاجة ارملة"
+  },
+  {
+    "id": "contact",
+    "q": {
+      "ar": "كيف أتواصل مع المؤسسة؟",
+      "en": "How do I contact the foundation?"
+    },
+    "a": {
+      "ar": "عبر نموذج التواصل في الموقع، أو برسالة خاصة على حسابي المؤسسة في إنستغرام وفيسبوك. مقر المؤسسة في بغداد – الكريعات.",
+      "en": "Through the contact form on this site, or by direct message on the foundation’s Instagram and Facebook accounts. The headquarters is in Al-Kuraiat, Baghdad."
+    },
+    "link": {
+      "to": "/services/contact",
+      "label": {
+        "ar": "نموذج التواصل",
+        "en": "Contact form"
+      }
+    },
+    "keys": "تواصل اتصال رقم هاتف عنوان مقر اين موقع بريد contact phone address email وين مقركم"
+  },
+  {
+    "id": "leaders",
+    "q": {
+      "ar": "من يقود المؤسسة؟",
+      "en": "Who leads the foundation?"
+    },
+    "a": {
+      "ar": "ترأس المؤسسة الدكتورة أنوار علي فكري، عضو مجلس محافظة بغداد سابقاً. نائب الرئيس هو المهندس مؤمل ماجد الجبوري.",
+      "en": "The foundation is led by Dr. Anwar Ali Fikry, a former member of the Baghdad Provincial Council. The vice-president is Eng. Muammal Majid al-Jubouri."
+    },
+    "link": {
+      "to": "/#about",
+      "label": {
+        "ar": "رئيس المؤسسة",
+        "en": "The president"
+      }
+    },
+    "keys": "رئيس رئيسة نائب انوار فكري مؤمل الجبوري ادارة قيادة president leader anwar muammal"
+  },
+  {
+    "id": "where",
+    "q": {
+      "ar": "أين تعمل المؤسسة؟",
+      "en": "Where does the foundation work?"
+    },
+    "a": {
+      "ar": "المقر في بغداد، والعمل الميداني شمل سبع محافظات: بغداد، البصرة، كربلاء، النجف، واسط، السليمانية، وصلاح الدين.",
+      "en": "It is based in Baghdad, and its field work has reached seven governorates: Baghdad, Basra, Karbala, Najaf, Wasit, Sulaymaniyah and Salah al-Din."
+    },
+    "link": {
+      "to": "/activities",
+      "label": {
+        "ar": "النشاطات الميدانية",
+        "en": "Field activities"
+      }
+    },
+    "keys": "اين محافظات مناطق بغداد البصرة كربلاء النجف واسط السليمانية صلاح الدين where governorates وين تعملون تشتغلون"
+  },
+  {
+    "id": "aman",
+    "q": {
+      "ar": "ما هي مبادرة «أمان»؟",
+      "en": "What is the “Aman” initiative?"
+    },
+    "a": {
+      "ar": "مبادرة أطلقتها رئاسة الجمهورية لمناهضة العنف ضد النساء والفتيات والوصول إلى النساء الأكثر حاجة للحماية. شاركت فيها الدكتورة أنوار علي فكري بزيارات للمدارس ومستشفى الرشاد ومحافظة صلاح الدين وجامعة تكريت.",
+      "en": "An initiative launched by the Presidency of the Republic against violence against women and girls. Dr. Anwar Ali Fikry took part with visits to schools, Al-Rashad Hospital, Salah al-Din governorate and Tikrit University."
+    },
+    "link": {
+      "to": "/activities/DgNKm1MRmUB",
+      "label": {
+        "ar": "قراءة الخبر",
+        "en": "Read the story"
+      }
+    },
+    "keys": "امان أمان المرأة النساء عنف حماية تمكين aman women violence"
+  },
+  {
+    "id": "drugs",
+    "q": {
+      "ar": "ما برنامج «لا للمخدرات نعم للحياة»؟",
+      "en": "What is “No to drugs, yes to life”?"
+    },
+    "a": {
+      "ar": "برنامج توعوي أطلقته المؤسسة في آذار 2026 بالتعاون مع المديرية العامة لشؤون المخدرات والمؤثرات العقلية، لتوعية الشباب ودعم تأهيل المتعافين وإعادة دمجهم في المجتمع.",
+      "en": "An awareness programme launched in March 2026 with the General Directorate for Narcotics and Psychotropic Substances Affairs, to raise awareness among young people and support the rehabilitation of people in recovery."
+    },
+    "link": {
+      "to": "/activities/DVqg1LVDNM6",
+      "label": {
+        "ar": "قراءة الخبر",
+        "en": "Read the story"
+      }
+    },
+    "keys": "مخدرات ادمان مدمن توعية شباب تأهيل drugs addiction"
+  },
+  {
+    "id": "athar",
+    "q": {
+      "ar": "ما هو تجمع صُنّاع الأثر؟",
+      "en": "What is Sunnaa al-Athar?"
+    },
+    "a": {
+      "ar": "مبادرة مجتمعية انطلقت في شباط 2026 لتوحيد الجهود التطوعية. أقامت في رمضان مأدبة إفطار لأكثر من 500 عائلة.",
+      "en": "A community initiative launched in February 2026 to unite volunteer efforts. In Ramadan it held an iftar for more than 500 families."
+    },
+    "link": {
+      "to": "/activities/DVMM6t1gGbY",
+      "label": {
+        "ar": "قراءة الخبر",
+        "en": "Read the story"
+      }
+    },
+    "keys": "صناع صنّاع الاثر الأثر تجمع افطار رمضان sunnaa athar iftar"
+  },
+  {
+    "id": "partner",
+    "q": {
+      "ar": "كيف تصبح جهتنا شريكاً؟",
+      "en": "How can our organisation partner with Wafi?"
+    },
+    "a": {
+      "ar": "املأ نموذج طلب الشراكة واذكر مجال التعاون ونبذة عن المقترح، ثم أرسله إلى المؤسسة.",
+      "en": "Fill in the partnership request with the area of cooperation and a short proposal, then send it to the foundation."
+    },
+    "link": {
+      "to": "/services/partnership",
+      "label": {
+        "ar": "طلب شراكة",
+        "en": "Partnership request"
+      }
+    },
+    "keys": "شراكة شريك تعاون منظمة جهة شركة راعي partner partnership sponsor"
+  },
+  {
+    "id": "sessions",
+    "q": {
+      "ar": "هل تقيم المؤسسة جلسات توعوية؟",
+      "en": "Does the foundation run awareness sessions?"
+    },
+    "a": {
+      "ar": "يمكنك تسجيل اهتمامك بالجلسات التوعوية، حضورياً أو عبر الإنترنت، وستتواصل معك المؤسسة عند تحديد موعد الجلسة القادمة.",
+      "en": "You can register your interest in awareness sessions, in person or online, and the foundation will contact you when the next one is scheduled."
+    },
+    "link": {
+      "to": "/services/session",
+      "label": {
+        "ar": "تسجيل الاهتمام",
+        "en": "Register interest"
+      }
+    },
+    "keys": "جلسة جلسات توعوية ندوة ورشة تدريب محاضرة session workshop training"
+  },
+  {
+    "id": "donate",
+    "q": {
+      "ar": "هل أستطيع التبرع عبر الموقع؟",
+      "en": "Can I donate through the website?"
+    },
+    "a": {
+      "ar": "الموقع لا يستقبل التبرعات حالياً. للاستفسار عن طرق الدعم تواصل مع المؤسسة مباشرة.",
+      "en": "The website does not take donations at present. To ask about ways to support the foundation, contact it directly."
+    },
+    "link": {
+      "to": "/services/contact",
+      "label": {
+        "ar": "تواصل معنا",
+        "en": "Contact us"
+      }
+    },
+    "keys": "تبرع تبرعات دعم مال حساب donate donation support money اتبرع اتبرعون نتبرع"
+  }
+]

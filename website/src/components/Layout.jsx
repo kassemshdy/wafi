@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Link, Outlet } from 'react-router-dom';
 import { useLang } from '../i18n.jsx';
 import content from '../data/content.json';
+import AskWafi from './AskWafi.jsx';
 
 const NAV = [
   { to: '/#mission', label: { ar: 'رسالتنا', en: 'Mission' } },
@@ -74,6 +75,7 @@ export default function Layout() {
           <p>{t(content.footer)}</p>
         </div>
       </footer>
+      <AskWafi />
     </>
   );
 }
