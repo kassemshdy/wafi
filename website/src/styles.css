@@ -416,3 +416,33 @@ html.ask-lock { overflow: hidden; }
   .ask__sheet { position: fixed; inset: 0; z-index: 1; width: auto; max-height: none; border: 0; border-radius: 0; box-shadow: none; padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
   .ask__spark { display: none; }
 }
+
+/* Ask Wafi: smaller type and icons */
+.ask__bar { padding: 6px 8px; padding-inline-start: 12px; gap: 10px; }
+.ask__bar input { font-size: .95rem; padding: 6px 0; }
+.ask__orb { width: 28px; height: 28px; }
+.ask__send { width: 40px; height: 40px; }
+.ask__send svg { width: 18px; height: 18px; }
+.ask__spark { width: 16px; height: 16px; }
+.ask__cardq i svg { width: 14px; height: 14px; }
+.ask__carda p { font-size: .93rem; line-height: 1.85; }
+.ask__link { font-size: .88rem; }
+.ask__more { font-size: .88rem; }
+@media (min-width: 701px) {
+  .ask__label { font-size: .85rem; }
+  .ask__cardq { font-size: .92rem; min-height: 44px; padding: 9px 14px; gap: 12px; }
+  .ask__cardq i { width: 24px; height: 24px; }
+  .ask__carda { padding-inline-start: 42px; padding-bottom: 14px; }
+}
+@media (max-width: 700px) {
+  .ask__headtitle strong { font-size: 1.05rem; }
+  .ask__badge { font-size: .74rem; }
+  .ask__close { width: 40px; height: 40px; font-size: 1.5rem; }
+  .ask__orb--big { width: 54px; height: 54px; }
+  .ask__hero { gap: 16px; }
+  .ask__hero h2 { font-size: clamp(1.5rem, 5vw, 1.9rem); }
+  .ask__label { font-size: .9rem; }
+  .ask__cardq { font-size: .97rem; min-height: 58px; padding: 14px 18px; }
+  .ask__cardq i { width: 32px; height: 32px; }
+  .ask__carda { padding: 14px 18px 18px; }
+}
