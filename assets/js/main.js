@@ -1,60 +1,16 @@
 (function () {
   'use strict';
 
-  var IG = 'https://www.instagram.com/p/';
-  var FB = 'https://www.facebook.com/';
+  // Activity data lives in assets/js/activities.js (window.WAFI_ACTIVITIES).
+  var ACTIVITIES = window.WAFI_ACTIVITIES || [];
 
-  // Selected activities from the official Instagram account, newest first.
-  var ACTIVITIES = [
-    { d: '2026-11-30', id: 'DgXSd6KxsZc', fb: FB + 'reel/1729014475607170/',
-      ar: ['حملة «أمان» في جامعة تكريت', 'لقاء رئيس الجامعة وعدد من الطالبات لبحث دور المرأة في المؤسسات الأكاديمية وتوفير بيئة جامعية آمنة.', 'صلاح الدين'],
-      en: ['“Aman” campaign at Tikrit University', 'Meeting with the university president and students on women’s role in academia and a safe campus.', 'Salah al-Din'] },
-    { d: '2026-11-30', id: 'DgXEEffEZ-C', fb: FB + 'd.anwar.ly.fkry/posts/pfbid012eNS89sJkm2j6xK1g5ga1RAFpi6LsJTgAg9oK7qzm52j4iZP3UgaqHzrQxVhNdHl',
-      ar: ['حملة «أمان» تصل إلى صلاح الدين', 'لقاء محافظ صلاح الدين الدكتور هيثم محمود الزهوان لبحث سبل دعم المرأة وتعزيز فرص تمكينها.', 'صلاح الدين'],
-      en: ['“Aman” campaign reaches Salah al-Din', 'Meeting with Governor Dr. Haitham Mahmoud al-Zahwan on supporting and empowering women.', 'Salah al-Din'] },
-    { d: '2026-11-27', id: 'DgPA5SaAT1q', fb: FB + 'reel/2033894743965876/',
-      ar: ['زيارة مستشفى الرشاد للأمراض النفسية', 'الاطلاع على أوضاع النزيلات والخدمات الطبية والنفسية والاجتماعية المقدمة لهن ضمن مبادرة «أمان».', 'بغداد'],
-      en: ['Visit to Al-Rashad Psychiatric Hospital', 'Reviewing conditions and services for women patients as part of the “Aman” initiative.', 'Baghdad'] },
-    { d: '2026-11-26', id: 'DgNKm1MRmUB', fb: FB + 'reel/1181304484402678/',
-      ar: ['المشاركة في مبادرة «أمان» لرئاسة الجمهورية', 'زيارات ميدانية للمدارس تزامناً مع حملة الـ16 يوماً لمناهضة العنف ضد المرأة.', 'بغداد'],
-      en: ['Joining the Presidency’s “Aman” initiative', 'School visits during the 16 Days of Activism against violence against women.', 'Baghdad'] },
-    { d: '2026-11-18', id: 'Df4owpeqnlN', fb: FB + 'reel/2577226129456525/',
-      ar: ['مهرجان «مبدعات من أرض دجلة والفرات»', 'نائب رئيس المؤسسة المهندس مؤمل ماجد الجبوري يشارك في المهرجان الذي أقامه قسم شؤون المرأة في وزارة الشباب والرياضة ويكرّم عدداً من المبدعات.', 'بغداد'],
-      en: ['“Creative Women of the Tigris and Euphrates” festival', 'Vice-president Eng. Muammal Majid al-Jubouri takes part in the Ministry of Youth and Sports festival and honours creative women.', 'Baghdad'] },
-    { d: '2026-10-04', fb: FB + 'reel/1002906849521628/',
-      ar: ['كسوة مدرسية لأبناء الشهداء', 'توزيع الكسوة المدرسية والمستلزمات الدراسية على أبناء شهداء العراق دعماً لعوائلهم.', 'بغداد'],
-      en: ['School clothing for children of the fallen', 'Distributing school uniforms and supplies to the children of Iraq’s fallen, in support of their families.', 'Baghdad'] },
-    { d: '2026-09-19', id: 'DdeiW2_AxER', fb: FB + 'd.anwar.ly.fkry/posts/pfbid0DYg3KTdb7DRqFtdjodezXsgKnXnAioWJwqC3DTcET6HiPbQ7HTTe3t7WZ2HVMb6Ql',
-      ar: ['عودة روضة مريم الأهلية', 'الروضة تعود إلى العمل بحلّة جديدة بعد غياب دام أكثر من خمس سنوات.', 'بغداد – الكريعات'],
-      en: ['Maryam Private Kindergarten reopens', 'The kindergarten returns with a new look after more than five years.', 'Al-Kuraiat, Baghdad'] },
-    { d: '2026-09-10', id: 'DdHnfgWxSfs', fb: FB + 'reel/1085669537164655/',
-      ar: ['أمسية مع أطفال دار الطفل العراقي', 'مشاركة الأطفال الأيتام ليلة استذكار، والتأكيد على مساندتهم نفسياً وإنسانياً.', 'بغداد'],
-      en: ['An evening with the Iraqi Child Home', 'Sharing a night of remembrance with orphaned children and stressing psychological and human support.', 'Baghdad'] },
-    { d: '2026-08-10', id: 'Db3XIHmF9-J', fb: FB + 'd.anwar.ly.fkry/posts/pfbid02NjHho9dFbvLFRzg7P7naY8QGboYuyoKki7VhSQdXctTUX8RhbQLdMM4yL1Ez5U2l',
-      ar: ['المؤتمر العشائري في السليمانية', 'مشاركة إلى جانب شيوخ ووجهاء العشائر تأكيداً على السلم الأهلي والوحدة الوطنية وثقافة الحوار.', 'السليمانية'],
-      en: ['Tribal conference in Sulaymaniyah', 'Taking part alongside tribal leaders in support of civil peace, national unity and dialogue.', 'Sulaymaniyah'] },
-    { d: '2026-07-31', id: 'DbcAeNOIDGC', fb: FB + 'reel/1027543106767678/',
-      ar: ['متابعة خدمات الزيارة الأربعينية', 'جولة ميدانية ولقاء محافظ كربلاء المهندس نصيف جاسم الخطابي للاطلاع على الخدمات المقدمة للزائرين.', 'كربلاء'],
-      en: ['Following up Arbaeen services', 'Field tour and meeting with Karbala Governor Nassif Jassim al-Khattabi on services for pilgrims.', 'Karbala'] },
-    { d: '2026-07-23', id: 'DbI2Tr-uotr',
-      ar: ['جولة في منفذ الشلامجة الحدودي', 'تفقد حركة دخول الزائرين وسير الإجراءات الأمنية والخدمية.', 'البصرة'],
-      en: ['Tour of the Shalamcheh border crossing', 'Inspecting pilgrim arrivals and the security and service arrangements.', 'Basra'] },
-    { d: '2026-06-04', id: 'DZKmAcQhaKf',
-      ar: ['عيد الغدير مع الأيتام', 'مشاركة أطفال دار الطفل العراقي احتفالهم بالعيد في أجواء من الفرح والمحبة.', 'بغداد'],
-      en: ['Eid al-Ghadir with orphaned children', 'Celebrating with the children of the Iraqi Child Home.', 'Baghdad'] },
-    { d: '2026-03-22', id: 'DWLZdnqtByL',
-      ar: ['البرنامج الرمضاني السنوي', 'مأدبة إفطار جماعي وتوزيع كسوة العيد على الأطفال الأيتام بمشاركة الداعمين والمتطوعين.', 'بغداد – الكريعات'],
-      en: ['Annual Ramadan programme', 'Shared iftar and Eid clothing for orphaned children, with supporters and volunteers.', 'Al-Kuraiat, Baghdad'] },
-    { d: '2026-03-09', id: 'DVqg1LVDNM6',
-      ar: ['إطلاق برنامج «لا للمخدرات نعم للحياة»', 'برنامج توعوي بالتعاون مع المديرية العامة لشؤون المخدرات والمؤثرات العقلية.', 'بغداد'],
-      en: ['Launch of “No to drugs, yes to life”', 'Awareness programme with the General Directorate for Narcotics Affairs.', 'Baghdad'] },
-    { d: '2026-02-25', id: 'DVMM6t1gGbY',
-      ar: ['انطلاق تجمع صُنّاع الأثر', 'مبادرة مجتمعية لتوحيد الجهود التطوعية وترسيخ التكافل والتضامن.', 'بغداد'],
-      en: ['Sunnaa al-Athar launched', 'A community initiative to unite volunteer efforts and strengthen solidarity.', 'Baghdad'] },
-    { d: '2025-05-21', id: 'DJ604Csoh7l',
-      ar: ['جولة تفقدية لعوائل الشهداء', 'زيارة عدد من العوائل في محافظة البصرة لمتابعة احتياجاتهم.', 'البصرة'],
-      en: ['Visits to families of the fallen', 'Meeting families in Basra to follow up on their needs.', 'Basra'] }
-  ];
+  var T = {
+    ar: { read: 'اقرأ المزيد', ig: 'المنشور على إنستغرام', fb: 'المنشور على فيسبوك', video: 'فيديو',
+          missing: 'لم نجد هذا النشاط.', note: '', photos: 'صور' },
+    en: { read: 'Read more', ig: 'View on Instagram', fb: 'View on Facebook', video: 'Video',
+          missing: 'This activity could not be found.',
+          note: 'The text below is the original post, in Arabic.', photos: 'photos' }
+  };
 
   var lang = 'ar';
   try { lang = localStorage.getItem('wafi-lang') || 'ar'; } catch (e) {}
@@ -74,32 +30,114 @@
     return n;
   }
 
-  function renderTimeline() {
-    var list = document.getElementById('timeline');
-    if (!list) return;
-    list.textContent = '';
-    ACTIVITIES.forEach(function (a) {
-      var t = a[lang];
-      var li = el('li');
-      var time = el('time', '', fmtDate(a.d));
-      time.dateTime = a.d;
-      var body = el('div');
-      body.appendChild(el('span', 'place', t[2]));
-      body.appendChild(el('h3', '', t[0]));
-      body.appendChild(el('p', '', t[1]));
-      var links = el('div', 'links');
-      [[a.id && IG + a.id + '/', lang === 'ar' ? 'إنستغرام' : 'Instagram'],
-       [a.fb, lang === 'ar' ? 'فيسبوك' : 'Facebook']].forEach(function (l) {
-        if (!l[0]) return;
-        var link = el('a', '', l[1]);
-        link.href = l[0];
-        link.target = '_blank';
-        link.rel = 'noopener';
-        links.appendChild(link);
-      });
-      li.appendChild(time); li.appendChild(body); li.appendChild(links);
-      list.appendChild(li);
+  function img(src, alt) {
+    var i = el('img');
+    i.src = src[0]; i.width = src[1]; i.height = src[2];
+    i.alt = alt || ''; i.loading = 'lazy';
+    return i;
+  }
+
+  function extLink(href, label, cls) {
+    var a = el('a', cls, label);
+    a.href = href; a.target = '_blank'; a.rel = 'noopener';
+    return a;
+  }
+
+  function socialLinks(a) {
+    var box = el('div', 'social');
+    if (a.ig) box.appendChild(extLink(a.ig, T[lang].ig, 'btn btn--indigo'));
+    if (a.fb) box.appendChild(extLink(a.fb, T[lang].fb, 'btn btn--line'));
+    return box;
+  }
+
+  function metaLine(a) {
+    var meta = el('p', 'post__meta');
+    var time = el('time', '', fmtDate(a.d)); time.dateTime = a.d;
+    meta.appendChild(time); meta.appendChild(el('span', '', a[lang][2]));
+    return meta;
+  }
+
+  function card(a) {
+    var t = a[lang];
+    var href = 'activity.html?id=' + encodeURIComponent(a.slug);
+    var c = el('article', 'post');
+    var link = el('a', 'post__img');
+    link.href = href;
+    link.setAttribute('aria-label', t[0]);
+    link.appendChild(img(a.imgs[0], ''));
+    if (a.video) link.appendChild(el('span', 'post__tag', T[lang].video));
+    else if (a.imgs.length > 1) link.appendChild(el('span', 'post__tag', a.imgs.length + ' ' + T[lang].photos));
+    c.appendChild(link);
+    var b = el('div', 'post__body');
+    b.appendChild(metaLine(a));
+    var h = el('h3');
+    var hl = el('a', '', t[0]); hl.href = href;
+    h.appendChild(hl); b.appendChild(h);
+    b.appendChild(el('p', '', t[1]));
+    var more = el('a', 'post__more', T[lang].read); more.href = href;
+    b.appendChild(more);
+    c.appendChild(b);
+    return c;
+  }
+
+  function renderList() {
+    document.querySelectorAll('[data-posts]').forEach(function (box) {
+      var limit = parseInt(box.getAttribute('data-posts'), 10) || ACTIVITIES.length;
+      box.textContent = '';
+      ACTIVITIES.slice(0, limit).forEach(function (a) { box.appendChild(card(a)); });
     });
+  }
+
+  function renderArticle() {
+    var box = document.getElementById('article');
+    if (!box) return;
+    var id = new URLSearchParams(location.search).get('id');
+    var a = ACTIVITIES.filter(function (x) { return x.slug === id; })[0];
+    box.textContent = '';
+    if (!a) {
+      box.appendChild(el('p', '', T[lang].missing));
+      return;
+    }
+    var t = a[lang];
+    document.title = t[0] + ' | ' + (lang === 'ar' ? 'مؤسسة وافي' : 'Wafi Foundation');
+
+    var head = el('header', 'article__head');
+    head.appendChild(metaLine(a));
+    head.appendChild(el('h1', '', t[0]));
+    head.appendChild(el('p', 'article__lead', t[1]));
+    box.appendChild(head);
+
+    var fig = el('figure', 'article__cover');
+    var cover = img(a.imgs[0], t[0]);
+    cover.loading = 'eager';
+    fig.appendChild(cover);
+    box.appendChild(fig);
+
+    var body = el('div', 'article__body');
+    if (T[lang].note) body.appendChild(el('p', 'article__note', T[lang].note));
+    var cap = el('div', 'article__caption');
+    cap.lang = 'ar'; cap.dir = 'rtl';
+    a.caption.split(/\n{2,}/).forEach(function (para) {
+      if (para.trim()) cap.appendChild(el('p', '', para));
+    });
+    body.appendChild(cap);
+    body.appendChild(socialLinks(a));
+    box.appendChild(body);
+
+    if (a.imgs.length > 1) {
+      var g = el('div', 'article__gallery');
+      a.imgs.slice(1).forEach(function (s) {
+        var f = el('figure'); f.appendChild(img(s, t[0])); g.appendChild(f);
+      });
+      box.appendChild(g);
+    }
+
+    var more = document.getElementById('morePosts');
+    if (more) {
+      more.textContent = '';
+      ACTIVITIES.filter(function (x) { return x.slug !== a.slug; }).slice(0, 3)
+        .forEach(function (x) { more.appendChild(card(x)); });
+    }
   }
 
   function applyLang() {
@@ -113,7 +151,8 @@
     document.getElementById('langBtn').textContent = lang === 'ar' ? 'EN' : 'عربي';
     var t = html.getAttribute(lang === 'ar' ? 'data-title-ar' : 'data-title-en');
     if (t) document.title = t;
-    renderTimeline();
+    renderList();
+    renderArticle();
   }
 
   document.getElementById('langBtn').addEventListener('click', function () {

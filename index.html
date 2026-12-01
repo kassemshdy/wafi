@@ -33,7 +33,7 @@
       <a href="#mission" data-en="Mission">رسالتنا</a>
       <a href="#programs" data-en="Programmes">البرامج</a>
       <a href="#about" data-en="President">رئيس المؤسسة</a>
-      <a href="#activity" data-en="News">الأخبار</a>
+      <a href="activities.html" data-en="Activities">النشاطات</a>
       <a href="#contact" data-en="Contact">تواصل</a>
       <button class="lang" id="langBtn" type="button" aria-label="Switch language">EN</button>
     </nav>
@@ -196,9 +196,14 @@
 
 <section class="sec" id="activity">
   <div class="wrap">
-    <p class="kicker" data-en="News">الأخبار</p>
-    <h2 data-en="Latest news and field work">آخر الأخبار والنشاطات الميدانية</h2>
-    <ol class="timeline" id="timeline"></ol>
+    <div class="sec__head">
+      <div>
+        <p class="kicker" data-en="Activities">النشاطات</p>
+        <h2 data-en="Latest news and field work">آخر الأخبار والنشاطات الميدانية</h2>
+      </div>
+      <a class="btn btn--line" href="activities.html" data-en="All activities">كل النشاطات</a>
+    </div>
+    <div class="posts" data-posts="6"></div>
   </div>
 </section>
 
@@ -253,6 +258,7 @@
   </div>
 </footer>
 
+<script src="assets/js/activities.js"></script>
 <script src="assets/js/main.js"></script>
 </body>
 </html>

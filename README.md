@@ -8,10 +8,14 @@ A static site with no build step: open `index.html`, or serve the folder with an
 python3 -m http.server 8000
 ```
 
-- `index.html`: the whole site on one page, Arabic by default. English text sits in `data-en` attributes.
-- `assets/js/main.js`: language switch, mobile menu, and the `ACTIVITIES` list that fills the activity section.
+- `index.html`: the home page, Arabic by default. English text sits in `data-en` attributes.
+- `activities.html`: all activities as a blog list.
+- `activity.html?id=…`: one activity, with its photos, the full post text and links to the original Instagram and Facebook posts.
+- `assets/js/activities.js`: the activity data (titles, summaries, captions, image paths, social links).
+- `assets/js/main.js`: language switch, mobile menu, and rendering of the activity cards and pages.
 - `assets/css/style.css`: styles. Brand colours are the variables at the top.
-- `assets/img/`: photos taken from the official Instagram account.
+- `assets/img/posts/`: photos downloaded from the Instagram and Facebook posts, named by post id.
 - `docs/profile.md`: what we know about Dr. Anwar and the foundation, and the open questions.
+- `docs/share/`: PDFs to share with Dr. Anwar and the foundation.
 
-To add an activity, add an entry to `ACTIVITIES` in `assets/js/main.js` with a date, the Instagram post id (`id`), the Facebook post link (`fb`), and Arabic and English text. Either link can be left out.
+To add an activity, add an entry at the top of the list in `assets/js/activities.js` and put its images in `assets/img/posts/`.
