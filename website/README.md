@@ -46,7 +46,7 @@ Photos are in `public/img/`.
 
 ## Ask Wafi
 
-A bar fixed to the bottom of every page. Clicking it opens a full-page sheet with suggested questions as cards. A card opens in place to show its prepared answer; the list does not jump or scroll. A typed question is matched against the prepared ones by keyword; if nothing matches, the visitor is told there is no ready answer and pointed to the contact form.
+A bar fixed to the bottom of every page. Clicking it shows suggested questions: as a full page on a phone, and as a plain white panel above the bar on a wider screen (no header, the page stays visible behind it). A question opens in place to show its prepared answer; the list does not jump or scroll. A typed question is matched against the prepared ones by keyword; if nothing matches, the visitor is told there is no ready answer and pointed to the contact form.
 
 It is not an AI model: every answer is written in advance in `src/data/faq.json`, nothing is generated and nothing is sent anywhere. To add a question, add an entry with `q`, `a` (both in Arabic and English), a `link`, and `keys`: the words people might type for it.
 

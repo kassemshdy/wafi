@@ -3,8 +3,8 @@ import { Link, useLocation } from 'react-router-dom';
 import { useLang } from '../i18n.jsx';
 import faq from '../data/faq.json';
 
-// "Ask Wafi": a bar fixed to the bottom of the page. Clicking it opens a full-page sheet with suggested
-// questions and prepared answers.
+// "Ask Wafi": a bar fixed to the bottom of the page. Clicking it shows suggested questions and prepared
+// answers: as a full page on a phone, and as a plain panel above the bar on a wider screen.
 // The answers are written in advance in src/data/faq.json. Nothing is generated and nothing is sent anywhere.
 
 // Makes Arabic and English text comparable: no diacritics, one form of alef, lower case.
@@ -37,6 +37,10 @@ const Chevron = () => (
   <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" /></svg>
 );
 
+const Spark = () => (
+  <svg className="ask__spark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M11 3l1.9 5.1L18 10l-5.1 1.9L11 17l-1.9-5.1L4 10l5.1-1.9L11 3zM18.5 15l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2z" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" /></svg>
+);
+
 export default function AskWafi() {
   const { t } = useLang();
   const [open, setOpen] = useState(false);
@@ -49,15 +53,20 @@ export default function AskWafi() {
 
   useEffect(() => { setOpen(false); }, [pathname]);
 
-  // While the full-page sheet is open: Escape closes it and the page behind does not scroll.
+  // On a phone the panel is a full page, so the page behind is locked. On a wider screen it is a
+  // panel above the bar, and a click anywhere else closes it. Escape closes it on both.
+  const rootRef = useRef(null);
   useEffect(() => {
     if (!open) return;
+    const phone = window.matchMedia && window.matchMedia('(max-width: 700px)').matches;
     const onKey = (e) => { if (e.key === 'Escape') setOpen(false); };
+    const onDown = (e) => { if (!phone && rootRef.current && !rootRef.current.contains(e.target)) setOpen(false); };
     document.addEventListener('keydown', onKey);
-    document.documentElement.classList.add('ask-lock');
+    document.addEventListener('pointerdown', onDown);
+    if (phone) document.documentElement.classList.add('ask-lock');
     // With a mouse, start typing straight away. On a phone, leave the keyboard down so the questions stay visible.
     if (window.matchMedia && window.matchMedia('(pointer: fine)').matches && inputRef.current) inputRef.current.focus();
-    return () => { document.removeEventListener('keydown', onKey); document.documentElement.classList.remove('ask-lock'); };
+    return () => { document.removeEventListener('keydown', onKey); document.removeEventListener('pointerdown', onDown); document.documentElement.classList.remove('ask-lock'); };
   }, [open]);
 
   // A typed question shows the matching cards, with the best match already open.
@@ -95,6 +104,7 @@ export default function AskWafi() {
     return (
       <div className={'ask__card' + (isOpen ? ' ask__card--open' : '')} key={it.id}>
         <button type="button" className="ask__cardq" aria-expanded={isOpen} aria-controls={'ask-a-' + it.id} onClick={(e) => toggle(it.id, e)}>
+          <Spark />
           <span>{t(it.q)}</span>
           <i aria-hidden="true"><Chevron /></i>
         </button>
@@ -109,7 +119,7 @@ export default function AskWafi() {
   };
 
   return (
-    <div className={'ask' + (open ? ' ask--open' : '')}>
+    <div className={'ask' + (open ? ' ask--open' : '')} ref={rootRef}>
       {open && (
         <section className="ask__sheet" role="dialog" aria-modal="true" aria-label={title}>
           <header className="ask__head">

@@ -348,7 +348,7 @@ blockquote { margin: 1.4em 0 0; padding-inline-start: 20px; border-inline-start:
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .foot { padding-bottom: 110px; }
 html.ask-lock { overflow: hidden; }
-.ask { position: fixed; z-index: 60; inset-inline: 0; bottom: 0; padding: 0 16px calc(16px + env(safe-area-inset-bottom, 0px)); display: flex; justify-content: center; pointer-events: none; }
+.ask { position: fixed; z-index: 60; inset-inline: 0; bottom: 0; padding: 0 16px calc(16px + env(safe-area-inset-bottom, 0px)); display: flex; flex-direction: column; align-items: center; gap: 10px; pointer-events: none; }
 .ask__bar { pointer-events: auto; position: relative; z-index: 2; width: min(100%, 720px); display: flex; align-items: center; gap: 12px; background: var(--white); border: 1.5px solid var(--line); border-radius: 40px; padding: 8px 10px; padding-inline-start: 14px; box-shadow: 0 10px 34px rgba(29, 27, 69, .22); }
 .ask--open .ask__bar { border-color: var(--indigo); box-shadow: 0 4px 18px rgba(29, 27, 69, .12); }
 .ask__orb { flex: none; width: 34px; height: 34px; border-radius: 50%; background: radial-gradient(circle at 32% 30%, var(--white) 0 12%, var(--lime) 40%, var(--indigo) 100%); box-shadow: 0 0 0 3px var(--tint); }
@@ -358,7 +358,7 @@ html.ask-lock { overflow: hidden; }
 .ask__bar input::placeholder { color: var(--muted); }
 .ask__send { flex: none; width: 46px; height: 46px; border-radius: 50%; border: 0; background: var(--indigo); color: var(--white); display: grid; place-items: center; cursor: pointer; }
 .ask__send:hover { background: var(--indigo-deep); }
-.ask__sheet { pointer-events: auto; position: fixed; inset: 0; z-index: 1; background: var(--white); display: flex; flex-direction: column; padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
+.ask__sheet { pointer-events: auto; width: min(100%, 720px); display: flex; flex-direction: column; background: var(--white); border: 1px solid var(--line); border-radius: 26px; box-shadow: 0 18px 50px rgba(29, 27, 69, .2); max-height: min(60vh, 520px); overflow: hidden; }
 .ask__head { flex: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 20px; border-bottom: 1px solid var(--line); padding-top: calc(14px + env(safe-area-inset-top, 0px)); }
 .ask__headtitle { display: flex; align-items: center; gap: 12px; }
 .ask__headtitle strong { font-family: var(--display); font-size: 1.2rem; color: var(--indigo-deep); }
@@ -390,3 +390,29 @@ html.ask-lock { overflow: hidden; }
 .crumb span { color: var(--muted); }
 .pagehead .crumb { margin-bottom: 1em; }
 @media (prefers-reduced-motion: reduce) { .ask__cardq i { transition: none; } }
+
+/* Ask Wafi on a wider screen: a plain panel above the bar. No header, no title, simple rows. */
+.ask__spark { flex: none; color: var(--indigo); }
+.ask__cardq span { flex: 1; min-width: 0; }
+@media (min-width: 701px) {
+  .ask__head, .ask__hero { display: none; }
+  .ask__log { padding: 14px 10px 12px; }
+  .ask__col { gap: 4px; }
+  .ask__label { margin: 4px 0 6px; padding-inline: 16px; font-size: .95rem; }
+  .ask__cards { gap: 2px; }
+  .ask__card { border: 0; border-radius: 16px; }
+  .ask__card:hover, .ask__card--open { background: var(--paper); }
+  .ask__cardq { min-height: 52px; padding: 12px 16px; font-size: 1.02rem; font-weight: 400; gap: 14px; }
+  .ask__cardq i { width: 30px; height: 30px; background: none; color: var(--muted); }
+  .ask__card--open .ask__cardq i { background: none; color: var(--indigo); }
+  .ask__carda { border-top: 0; padding: 0 16px 16px; padding-inline-start: 50px; }
+  .ask__none { margin-inline: 10px; }
+  .ask__more { margin-top: 4px; }
+}
+/* Ask Wafi on a phone: a full page. */
+@media (max-width: 700px) {
+  .ask { gap: 0; }
+  .ask__bar { position: relative; z-index: 2; }
+  .ask__sheet { position: fixed; inset: 0; z-index: 1; width: auto; max-height: none; border: 0; border-radius: 0; box-shadow: none; padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
+  .ask__spark { display: none; }
+}
