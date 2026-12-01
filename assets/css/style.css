@@ -240,3 +240,6 @@ blockquote { margin: 1.4em 0 0; padding-inline-start: 20px; border-inline-start:
 }
 .vp { margin-top: 1.2em; font-size: .95rem; color: var(--muted); }
 .vp b { color: var(--ink); font-weight: 600; }
+.timeline .links { display: flex; gap: 8px; flex-wrap: wrap; }
+.timeline .links a { border: 1.5px solid var(--indigo); padding: 3px 12px; border-radius: var(--r); text-decoration: none; }
+.timeline .links a:hover { background: var(--indigo); color: var(--white); }

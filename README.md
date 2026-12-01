@@ -14,4 +14,4 @@ python3 -m http.server 8000
 - `assets/img/`: photos taken from the official Instagram account.
 - `docs/profile.md`: what we know about Dr. Anwar and the foundation, and the open questions.
 
-To add an activity, add an entry to `ACTIVITIES` in `assets/js/main.js` with a date, an Instagram post id (or a full `url`), and Arabic and English text.
+To add an activity, add an entry to `ACTIVITIES` in `assets/js/main.js` with a date, the Instagram post id (`id`), the Facebook post link (`fb`), and Arabic and English text. Either link can be left out.
