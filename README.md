@@ -23,3 +23,5 @@ To add an activity, add an entry at the top of the list in `assets/js/activities
 ## React version
 
 A React rebuild of the site, with working forms, is in `website/`. See `website/README.md`.
+
+
