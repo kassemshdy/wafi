@@ -585,9 +585,9 @@
  },
  "deputy": {
   "img": {
-   "src": "/img/muammal.jpg",
-   "w": 150,
-   "h": 150,
+   "src": "/img/muammal.jpg?v=1",
+   "w": 512,
+   "h": 640,
    "alt": "المهندس مؤمل ماجد الجبوري"
   },
   "kicker": {
