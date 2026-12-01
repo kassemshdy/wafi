@@ -1,6 +1,6 @@
 # Wafi website (React)
 
-The Wafi Foundation site rebuilt in React, with working forms. The older static site at the repo root is unchanged.
+The Wafi Foundation site rebuilt in React. It is fully static: no server code and no database. All content is JSON files in this folder. The older static site at the repo root is unchanged.
 
 Built with Vite, React 18 and React Router. Arabic by default, with an English switch.
 
@@ -26,45 +26,42 @@ npm run build
 | `/services` | The list of forms |
 | `/services/<form>` | A form: `contact`, `volunteer`, `partnership`, `help`, `session` |
 
-## Where things are
+## Content: JSON files in `src/data/`
 
-- `src/data/content.json`: all home-page text, in Arabic and English.
-- `src/data/activities.json`: the activities. Add new ones at the top.
-- `src/forms.js`: the form definitions and their validation. The pages and the server both read this file, so a field is defined once.
-- `src/pages/`, `src/components/`: the pages and shared pieces.
-- `functions/api/submit.js`: receives form submissions.
-- `schema.sql`: the table that stores them.
-- `public/img/`: photos.
+Edit these on GitHub and push; the site rebuilds itself.
 
-## Deploying on Cloudflare Pages
+| File | Holds |
+|---|---|
+| `content.json` | All home-page text, in Arabic and English |
+| `activities.json` | The activities, newest first |
+| `forms.json` | The five forms: their fields, labels and options |
+| `site.json` | Where form messages go: `whatsapp`, `email`, and the Instagram and Facebook links |
 
-Project settings:
+Photos are in `public/img/`.
 
+## How the forms work
+
+Nothing a visitor types is sent to a server or stored.
+
+1. The visitor fills in a form. The page checks it.
+2. The page turns the answers into a short Arabic message and shows it.
+3. The visitor sends that message themselves.
+
+Which send buttons appear depends on `src/data/site.json`:
+
+- `whatsapp` set (international format, for example `9647700000000`): a "Send on WhatsApp" button opens WhatsApp with the message ready.
+- `email` set: a "Send by email" button opens the visitor's mail app with the message ready.
+- Neither set (the current state): the visitor copies the message and sends it as a direct message on Instagram or Facebook.
+
+**To do:** put the foundation's WhatsApp number or email in `site.json`. Until then the forms work, but through copy and paste.
+
+## Deploying on Cloudflare
+
+`wrangler.jsonc` tells Cloudflare to serve the built `dist/` folder as static files, with the React app handling inner pages.
+
+Project settings (Workers Builds, connected to this repo):
+
+- Branch: `react-website`
 - Root directory: `website`
 - Build command: `npm run build`
-- Build output directory: `dist`
-
-`public/_redirects` sends every address to the app, so links to inner pages work when opened directly.
-
-## Making the forms save
-
-The forms post to `/api/submit`. Until a database is connected, a submission shows the visitor an error and saves nothing.
-
-1. Create a D1 database in the Cloudflare account, for example `wafi`.
-2. Run `schema.sql` on it (D1 console, or the command below).
-3. In the Pages project, open Settings → Bindings and add a D1 binding named `DB` pointing at that database.
-4. Redeploy.
-
-```bash
-npx wrangler d1 execute wafi --remote --file=schema.sql
-```
-
-Optional: set an environment variable `NOTIFY_WEBHOOK` to a webhook address. Each submission then posts a short notice there with the form name and reference number, and no personal details.
-
-To read submissions, query the `submissions` table in the D1 console. There is no admin screen yet.
-
-## Before the forms go public
-
-- Decide who answers each form and how fast.
-- The help-request form collects personal details from vulnerable people. Limit who can open the database.
-- Spam protection is a hidden field only. Add Cloudflare Turnstile if spam appears.
+- Deploy command: `npx wrangler deploy`

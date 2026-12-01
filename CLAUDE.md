@@ -11,8 +11,8 @@ Background on the foundation, Dr. Anwar and Eng. Muammal, plus the editorial rul
 | Where | Repo root | `website/` |
 | Branch | `claude/funny-dijkstra-kli201` (also the repo's default branch) | `react-website` only |
 | Stack | Plain HTML, CSS, JavaScript. No build step. | Vite, React 18, React Router |
-| Forms | None | Five forms and a submission endpoint |
-| Status | **Live** at `https://wafi.halyoon.com` | Built and tested, not deployed |
+| Forms | None | Five forms. No server: the visitor sends the message themselves |
+| Status | **Live** at `https://wafi.halyoon.com` | Built and tested. Fully static, no database. |
 
 The `react-website` branch contains both versions. Until the React site replaces the live one, a content change (a new activity, a text fix) has to be made in both places.
 
@@ -59,19 +59,19 @@ npm run build
 |---|---|
 | `src/data/content.json` | All home-page text in Arabic and English |
 | `src/data/activities.json` | The activities, newest first |
-| `src/forms.js` | Form definitions and validation, shared by the pages and the server |
+| `src/data/forms.json` | The five forms: fields, labels, options |
+| `src/data/site.json` | Where form messages go: `whatsapp`, `email`, Instagram and Facebook links |
+| `src/forms.js` | Checks a form entry and turns it into an Arabic message |
 | `src/pages/` | `Home`, `Activities`, `Activity`, `Services`, `FormPage`, `NotFound` |
 | `src/components/` | `Layout` (header, footer, contact band), `PostCard` |
 | `src/i18n.jsx` | Language context: `useLang()` gives `t({ar, en})`, `lang`, `toggle` |
 | `src/styles.css` | Styles, copied from the static site plus the form styles |
-| `functions/api/submit.js` | Cloudflare Pages Function that receives form submissions |
-| `schema.sql` | The D1 table that stores them |
+| `wrangler.jsonc` | Tells Cloudflare to serve `dist/` as static files |
 | `public/img/` | Photos |
-| `public/_redirects` | Sends every address to the app so inner pages open directly |
 
 Routes: `/`, `/activities`, `/activities/<slug>`, `/services`, `/services/<form>` where the form is `contact`, `volunteer`, `partnership`, `help` or `session`.
 
-**Forms.** A field is defined once in `src/forms.js`; the page renders it and the server validates it with the same `validate()` function. Submissions post to `/api/submit`. Without a D1 database bound as `DB`, the endpoint answers 503 and the visitor is told nothing was saved. A hidden field is the only spam protection.
+**Forms.** The owner asked for no database: everything is static JSON in the repo. A form is checked in the browser, turned into a short Arabic message, and shown to the visitor, who sends it by WhatsApp or email if `site.json` has a number or address, and otherwise copies it into an Instagram or Facebook message. Nothing is posted to a server or stored. Do not add a backend or database without being asked.
 
 ## Deployment
 
@@ -79,13 +79,12 @@ Hosting is Cloudflare Pages in the Halyoon account, connected to this GitHub rep
 
 **Live static site:** branch `claude/funny-dijkstra-kli201`, no build command, output directory `/`, custom domain `wafi.halyoon.com`.
 
-**React site (not yet deployed):**
+**React site:** a Cloudflare Worker project named `wafi` built from the repo (Workers Builds), serving static files only.
 
-- Production branch: `react-website`
+- Branch: `react-website`
 - Root directory: `website`
 - Build command: `npm run build`
-- Build output directory: `dist`
-- For the forms to save: create a D1 database, run `website/schema.sql` on it, and bind it to the project as `DB`. Optional variable `NOTIFY_WEBHOOK` posts a short notice per submission.
+- Deploy command: `npx wrangler deploy` (reads `website/wrangler.jsonc`)
 
 Claude sessions have had no access to the Halyoon Cloudflare account, so deployment settings are changed by the owner in the dashboard.
 

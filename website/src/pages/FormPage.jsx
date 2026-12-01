@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { useLang, useTitle } from '../i18n.jsx';
-import { formById, validate } from '../forms.js';
+import { formById, sendLinks, toMessage, validate } from '../forms.js';
+import site from '../data/site.json';
 import NotFound from './NotFound.jsx';
 
 const ERR = {
@@ -74,12 +75,12 @@ export default function FormPage() {
   const form = formById(formId);
   const [data, setData] = useState({});
   const [errors, setErrors] = useState({});
-  const [state, setState] = useState({ status: 'idle' });   // idle | sending | done | failed
-  const [trap, setTrap] = useState('');
+  const [message, setMessage] = useState('');   // set once the form is complete
+  const [copied, setCopied] = useState(false);
   useTitle(form ? t(form.title) + ' | ' + t({ ar: 'مؤسسة وافي', en: 'Wafi Foundation' }) : null);
   if (!form) return <NotFound />;
 
-  async function onSubmit(e) {
+  function onSubmit(e) {
     e.preventDefault();
     const res = validate(form, data);
     setErrors(res.errors);
@@ -88,31 +89,45 @@ export default function FormPage() {
       if (first) first.focus();
       return;
     }
-    setState({ status: 'sending' });
-    try {
-      const r = await fetch('/api/submit', {
-        method: 'POST', headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ form: form.id, lang, data: res.clean, website: trap }),
-      });
-      const body = await r.json().catch(() => ({}));
-      if (r.ok && body.ok) setState({ status: 'done', ref: body.ref });
-      else if (r.status === 422 && body.errors) { setErrors(body.errors); setState({ status: 'idle' }); }
-      else setState({ status: 'failed' });
-    } catch (err) {
-      setState({ status: 'failed' });
-    }
+    setMessage(toMessage(form, res.clean));
+    setCopied(false);
+    window.scrollTo(0, 0);
   }
 
-  if (state.status === 'done') {
+  async function copy() {
+    try { await navigator.clipboard.writeText(message); setCopied(true); }
+    catch (err) { const box = document.getElementById('message-text'); if (box) { box.focus(); box.select(); } }
+  }
+
+  // Step two: nothing has been sent or stored yet. The visitor sends the message themselves.
+  if (message) {
+    const links = sendLinks(site, form, message);
+    const direct = links.whatsapp || links.email;
     return (
       <section className="sec">
         <div className="wrap wrap--narrow">
-          <div className="formcard done" role="status">
-            <span className="done__tick" aria-hidden="true">✓</span>
-            <h1>{t({ ar: 'تم استلام طلبك', en: 'Your request was received' })}</h1>
-            {state.ref && <p className="done__ref">{t({ ar: 'رقم الطلب:', en: 'Request number:' })} <b dir="ltr">{state.ref}</b></p>}
-            <p>{t({ ar: 'سيتواصل معك فريق المؤسسة. احتفظ برقم الطلب للمتابعة.', en: 'The foundation’s team will contact you. Keep the request number to follow up.' })}</p>
-            <p className="more"><Link className="btn btn--indigo" to="/">{t({ ar: 'العودة إلى الرئيسية', en: 'Back to home' })}</Link></p>
+          <div className="formcard">
+            <header className="formcard__head">
+              <h1>{t({ ar: 'خطوة أخيرة: أرسل طلبك', en: 'One last step: send your request' })}</h1>
+              <p>{direct
+                ? t({ ar: 'طلبك جاهز. اضغط الزر لإرساله إلى المؤسسة.', en: 'Your request is ready. Press the button to send it to the foundation.' })
+                : t({ ar: 'طلبك جاهز. انسخ الرسالة وأرسلها إلينا في رسالة خاصة على إنستغرام أو فيسبوك.', en: 'Your request is ready. Copy the message and send it to us as a direct message on Instagram or Facebook.' })}</p>
+            </header>
+            <div className="formcard__body">
+              <p className="formcard__notice">{t({ ar: 'لم يُرسل الطلب بعد، والموقع لا يحفظ بياناتك. يصل الطلب إلى المؤسسة عند إرسالك الرسالة.', en: 'The request has not been sent yet, and this site does not store your details. The foundation receives it when you send the message.' })}</p>
+              <div className="field">
+                <label htmlFor="message-text">{t({ ar: 'نص الرسالة', en: 'Message text' })}</label>
+                <textarea id="message-text" className="message" dir="rtl" lang="ar" readOnly rows={Math.min(14, message.split('\n').length + 1)} value={message} />
+              </div>
+              <div className="sendrow">
+                {links.whatsapp && <a className="btn btn--lime" href={links.whatsapp} target="_blank" rel="noopener">{t({ ar: 'إرسال عبر واتساب', en: 'Send on WhatsApp' })}</a>}
+                {links.email && <a className="btn btn--indigo" href={links.email}>{t({ ar: 'إرسال بالبريد الإلكتروني', en: 'Send by email' })}</a>}
+                <button type="button" className={'btn ' + (direct ? 'btn--line' : 'btn--lime')} onClick={copy}>{copied ? t({ ar: 'تم النسخ ✓', en: 'Copied ✓' }) : t({ ar: 'نسخ الرسالة', en: 'Copy message' })}</button>
+                <a className="btn btn--line" href={site.instagram} target="_blank" rel="noopener">{t({ ar: 'فتح إنستغرام', en: 'Open Instagram' })}</a>
+                <a className="btn btn--line" href={site.facebook} target="_blank" rel="noopener">{t({ ar: 'فتح فيسبوك', en: 'Open Facebook' })}</a>
+              </div>
+              <p className="field__hint"><button type="button" className="linklike" onClick={() => setMessage('')}>{t({ ar: 'تعديل الطلب', en: 'Edit the request' })}</button></p>
+            </div>
           </div>
         </div>
       </section>
@@ -134,14 +149,7 @@ export default function FormPage() {
               <Field key={f.name} f={f} value={data[f.name]} error={errors[f.name]}
                 onChange={(v) => { setData((d) => ({ ...d, [f.name]: v })); setErrors((er) => ({ ...er, [f.name]: undefined })); }} />
             ))}
-            {/* Hidden from people; automated spam fills it in. */}
-            <div className="trap" aria-hidden="true"><label>Website<input tabIndex="-1" autoComplete="off" value={trap} onChange={(e) => setTrap(e.target.value)} /></label></div>
-            {state.status === 'failed' && (
-              <p className="formcard__error" role="alert">{t({ ar: 'تعذّر إرسال الطلب. لم يُحفظ أي شيء. حاول مرة أخرى، أو راسلنا عبر إنستغرام أو فيسبوك.', en: 'The request could not be sent and nothing was saved. Try again, or message us on Instagram or Facebook.' })}</p>
-            )}
-            <button className="btn btn--lime formcard__submit" type="submit" disabled={state.status === 'sending'}>
-              {state.status === 'sending' ? t({ ar: 'جارٍ الإرسال…', en: 'Sending…' }) : t(form.submit)}
-            </button>
+            <button className="btn btn--lime formcard__submit" type="submit">{t({ ar: 'متابعة', en: 'Continue' })}</button>
             <p className="field__hint">{t({ ar: 'الحقول المعلّمة بـ * مطلوبة.', en: 'Fields marked * are required.' })}</p>
           </div>
         </form>

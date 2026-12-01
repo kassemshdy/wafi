@@ -1,0 +1,773 @@
+[
+ {
+  "id": "contact",
+  "phase": 1,
+  "title": {
+   "ar": "تواصل معنا",
+   "en": "Contact us"
+  },
+  "intro": {
+   "ar": "للاستفسارات العامة والإعلامية.",
+   "en": "For general and media enquiries."
+  },
+  "submit": {
+   "ar": "إرسال الرسالة",
+   "en": "Send message"
+  },
+  "fields": [
+   {
+    "name": "name",
+    "type": "text",
+    "required": true,
+    "max": 80,
+    "label": {
+     "ar": "الاسم الكامل",
+     "en": "Full name"
+    }
+   },
+   {
+    "name": "phone",
+    "type": "tel",
+    "required": true,
+    "max": 20,
+    "label": {
+     "ar": "رقم الهاتف",
+     "en": "Phone number"
+    },
+    "hint": {
+     "ar": "مثال: 07XX XXX XXXX",
+     "en": "Example: 07XX XXX XXXX"
+    }
+   },
+   {
+    "name": "topic",
+    "type": "select",
+    "required": true,
+    "label": {
+     "ar": "موضوع الرسالة",
+     "en": "Topic"
+    },
+    "options": [
+     {
+      "value": "general",
+      "ar": "استفسار عام",
+      "en": "General enquiry"
+     },
+     {
+      "value": "media",
+      "ar": "استفسار إعلامي",
+      "en": "Media enquiry"
+     },
+     {
+      "value": "other",
+      "ar": "موضوع آخر",
+      "en": "Something else"
+     }
+    ]
+   },
+   {
+    "name": "message",
+    "type": "textarea",
+    "required": true,
+    "max": 2000,
+    "label": {
+     "ar": "الرسالة",
+     "en": "Message"
+    }
+   }
+  ]
+ },
+ {
+  "id": "volunteer",
+  "phase": 1,
+  "title": {
+   "ar": "استمارة التطوع",
+   "en": "Volunteer sign-up"
+  },
+  "intro": {
+   "ar": "انضم إلى تجمع صُنّاع الأثر وشارك في نشاطات المؤسسة.",
+   "en": "Join the Sunnaa al-Athar volunteers and take part in the foundation’s work."
+  },
+  "submit": {
+   "ar": "تسجيل كمتطوع",
+   "en": "Sign up"
+  },
+  "fields": [
+   {
+    "name": "name",
+    "type": "text",
+    "required": true,
+    "max": 80,
+    "label": {
+     "ar": "الاسم الكامل",
+     "en": "Full name"
+    }
+   },
+   {
+    "name": "phone",
+    "type": "tel",
+    "required": true,
+    "max": 20,
+    "label": {
+     "ar": "رقم الهاتف",
+     "en": "Phone number"
+    },
+    "hint": {
+     "ar": "مثال: 07XX XXX XXXX",
+     "en": "Example: 07XX XXX XXXX"
+    }
+   },
+   {
+    "name": "governorate",
+    "type": "select",
+    "required": true,
+    "label": {
+     "ar": "المحافظة",
+     "en": "Governorate"
+    },
+    "options": [
+     {
+      "value": "baghdad",
+      "ar": "بغداد",
+      "en": "Baghdad"
+     },
+     {
+      "value": "basra",
+      "ar": "البصرة",
+      "en": "Basra"
+     },
+     {
+      "value": "karbala",
+      "ar": "كربلاء",
+      "en": "Karbala"
+     },
+     {
+      "value": "najaf",
+      "ar": "النجف",
+      "en": "Najaf"
+     },
+     {
+      "value": "wasit",
+      "ar": "واسط",
+      "en": "Wasit"
+     },
+     {
+      "value": "babil",
+      "ar": "بابل",
+      "en": "Babil"
+     },
+     {
+      "value": "diyala",
+      "ar": "ديالى",
+      "en": "Diyala"
+     },
+     {
+      "value": "salahaldin",
+      "ar": "صلاح الدين",
+      "en": "Salah al-Din"
+     },
+     {
+      "value": "anbar",
+      "ar": "الأنبار",
+      "en": "Anbar"
+     },
+     {
+      "value": "nineveh",
+      "ar": "نينوى",
+      "en": "Nineveh"
+     },
+     {
+      "value": "kirkuk",
+      "ar": "كركوك",
+      "en": "Kirkuk"
+     },
+     {
+      "value": "dhiqar",
+      "ar": "ذي قار",
+      "en": "Dhi Qar"
+     },
+     {
+      "value": "maysan",
+      "ar": "ميسان",
+      "en": "Maysan"
+     },
+     {
+      "value": "muthanna",
+      "ar": "المثنى",
+      "en": "Muthanna"
+     },
+     {
+      "value": "qadisiyah",
+      "ar": "القادسية",
+      "en": "Al-Qadisiyah"
+     },
+     {
+      "value": "erbil",
+      "ar": "أربيل",
+      "en": "Erbil"
+     },
+     {
+      "value": "sulaymaniyah",
+      "ar": "السليمانية",
+      "en": "Sulaymaniyah"
+     },
+     {
+      "value": "duhok",
+      "ar": "دهوك",
+      "en": "Duhok"
+     }
+    ]
+   },
+   {
+    "name": "skills",
+    "type": "chips",
+    "label": {
+     "ar": "المهارات",
+     "en": "Skills"
+    },
+    "options": [
+     {
+      "value": "teaching",
+      "ar": "التعليم",
+      "en": "Teaching"
+     },
+     {
+      "value": "photo",
+      "ar": "التصوير",
+      "en": "Photography"
+     },
+     {
+      "value": "firstaid",
+      "ar": "الإسعافات الأولية",
+      "en": "First aid"
+     },
+     {
+      "value": "events",
+      "ar": "تنظيم الفعاليات",
+      "en": "Event organising"
+     },
+     {
+      "value": "design",
+      "ar": "التصميم",
+      "en": "Design"
+     },
+     {
+      "value": "driving",
+      "ar": "النقل والتوزيع",
+      "en": "Transport and distribution"
+     }
+    ]
+   },
+   {
+    "name": "availability",
+    "type": "chips",
+    "label": {
+     "ar": "أوقات التفرغ",
+     "en": "Availability"
+    },
+    "options": [
+     {
+      "value": "weekends",
+      "ar": "عطلة نهاية الأسبوع",
+      "en": "Weekends"
+     },
+     {
+      "value": "evenings",
+      "ar": "مساءً",
+      "en": "Evenings"
+     },
+     {
+      "value": "seasons",
+      "ar": "المواسم والمناسبات",
+      "en": "Seasons and occasions"
+     }
+    ]
+   },
+   {
+    "name": "about",
+    "type": "textarea",
+    "max": 1000,
+    "label": {
+     "ar": "نبذة قصيرة عنك (اختياري)",
+     "en": "A little about you (optional)"
+    }
+   },
+   {
+    "name": "consent",
+    "type": "consent",
+    "required": true,
+    "label": {
+     "ar": "أوافق على تواصل المؤسسة معي بخصوص فرص التطوع.",
+     "en": "I agree to be contacted by the foundation about volunteering."
+    }
+   }
+  ]
+ },
+ {
+  "id": "partnership",
+  "phase": 1,
+  "title": {
+   "ar": "طلب شراكة",
+   "en": "Partnership request"
+  },
+  "intro": {
+   "ar": "للمنظمات والجهات الحكومية والشركات الراغبة بالتعاون.",
+   "en": "For NGOs, government bodies and companies that want to work with us."
+  },
+  "submit": {
+   "ar": "إرسال الطلب",
+   "en": "Send request"
+  },
+  "fields": [
+   {
+    "name": "organisation",
+    "type": "text",
+    "required": true,
+    "max": 120,
+    "label": {
+     "ar": "اسم الجهة",
+     "en": "Organisation name"
+    }
+   },
+   {
+    "name": "orgType",
+    "type": "select",
+    "required": true,
+    "label": {
+     "ar": "نوع الجهة",
+     "en": "Organisation type"
+    },
+    "options": [
+     {
+      "value": "ngo",
+      "ar": "منظمة غير حكومية",
+      "en": "Non-governmental organisation"
+     },
+     {
+      "value": "gov",
+      "ar": "جهة حكومية",
+      "en": "Government body"
+     },
+     {
+      "value": "company",
+      "ar": "شركة",
+      "en": "Company"
+     },
+     {
+      "value": "other",
+      "ar": "أخرى",
+      "en": "Other"
+     }
+    ]
+   },
+   {
+    "name": "name",
+    "type": "text",
+    "required": true,
+    "max": 80,
+    "label": {
+     "ar": "اسم المسؤول",
+     "en": "Contact person"
+    }
+   },
+   {
+    "name": "phone",
+    "type": "tel",
+    "required": true,
+    "max": 20,
+    "label": {
+     "ar": "رقم الهاتف",
+     "en": "Phone number"
+    },
+    "hint": {
+     "ar": "مثال: 07XX XXX XXXX",
+     "en": "Example: 07XX XXX XXXX"
+    }
+   },
+   {
+    "name": "areas",
+    "type": "chips",
+    "label": {
+     "ar": "مجال التعاون",
+     "en": "Area of cooperation"
+    },
+    "options": [
+     {
+      "value": "orphans",
+      "ar": "رعاية الأيتام",
+      "en": "Orphan care"
+     },
+     {
+      "value": "women",
+      "ar": "حماية المرأة",
+      "en": "Women’s protection"
+     },
+     {
+      "value": "drugs",
+      "ar": "مكافحة المخدرات",
+      "en": "Anti-drugs"
+     },
+     {
+      "value": "volunteering",
+      "ar": "التطوع",
+      "en": "Volunteering"
+     },
+     {
+      "value": "education",
+      "ar": "التربية والتعليم",
+      "en": "Education"
+     }
+    ]
+   },
+   {
+    "name": "proposal",
+    "type": "textarea",
+    "required": true,
+    "max": 2000,
+    "label": {
+     "ar": "نبذة عن المقترح",
+     "en": "About the proposal"
+    }
+   }
+  ]
+ },
+ {
+  "id": "help",
+  "phase": 2,
+  "title": {
+   "ar": "طلب مساعدة",
+   "en": "Request help"
+  },
+  "intro": {
+   "ar": "لأولياء الأيتام والعوائل المحتاجة. تُدرس الطلبات بسرّية تامة.",
+   "en": "For orphans’ guardians and families in need. Requests are handled in confidence."
+  },
+  "submit": {
+   "ar": "تقديم الطلب",
+   "en": "Submit request"
+  },
+  "notice": {
+   "ar": "في الحالات الطارئة أو عند التعرض لخطر، يُرجى الاتصال بالجهات المختصة مباشرة. هذا النموذج ليس خدمة طوارئ.",
+   "en": "In an emergency or if you are in danger, contact the authorities directly. This form is not an emergency service."
+  },
+  "fields": [
+   {
+    "name": "name",
+    "type": "text",
+    "required": true,
+    "max": 80,
+    "label": {
+     "ar": "اسم مقدّم الطلب",
+     "en": "Applicant’s name"
+    }
+   },
+   {
+    "name": "phone",
+    "type": "tel",
+    "required": true,
+    "max": 20,
+    "label": {
+     "ar": "رقم الهاتف",
+     "en": "Phone number"
+    },
+    "hint": {
+     "ar": "مثال: 07XX XXX XXXX",
+     "en": "Example: 07XX XXX XXXX"
+    }
+   },
+   {
+    "name": "governorate",
+    "type": "select",
+    "required": true,
+    "label": {
+     "ar": "المحافظة",
+     "en": "Governorate"
+    },
+    "options": [
+     {
+      "value": "baghdad",
+      "ar": "بغداد",
+      "en": "Baghdad"
+     },
+     {
+      "value": "basra",
+      "ar": "البصرة",
+      "en": "Basra"
+     },
+     {
+      "value": "karbala",
+      "ar": "كربلاء",
+      "en": "Karbala"
+     },
+     {
+      "value": "najaf",
+      "ar": "النجف",
+      "en": "Najaf"
+     },
+     {
+      "value": "wasit",
+      "ar": "واسط",
+      "en": "Wasit"
+     },
+     {
+      "value": "babil",
+      "ar": "بابل",
+      "en": "Babil"
+     },
+     {
+      "value": "diyala",
+      "ar": "ديالى",
+      "en": "Diyala"
+     },
+     {
+      "value": "salahaldin",
+      "ar": "صلاح الدين",
+      "en": "Salah al-Din"
+     },
+     {
+      "value": "anbar",
+      "ar": "الأنبار",
+      "en": "Anbar"
+     },
+     {
+      "value": "nineveh",
+      "ar": "نينوى",
+      "en": "Nineveh"
+     },
+     {
+      "value": "kirkuk",
+      "ar": "كركوك",
+      "en": "Kirkuk"
+     },
+     {
+      "value": "dhiqar",
+      "ar": "ذي قار",
+      "en": "Dhi Qar"
+     },
+     {
+      "value": "maysan",
+      "ar": "ميسان",
+      "en": "Maysan"
+     },
+     {
+      "value": "muthanna",
+      "ar": "المثنى",
+      "en": "Muthanna"
+     },
+     {
+      "value": "qadisiyah",
+      "ar": "القادسية",
+      "en": "Al-Qadisiyah"
+     },
+     {
+      "value": "erbil",
+      "ar": "أربيل",
+      "en": "Erbil"
+     },
+     {
+      "value": "sulaymaniyah",
+      "ar": "السليمانية",
+      "en": "Sulaymaniyah"
+     },
+     {
+      "value": "duhok",
+      "ar": "دهوك",
+      "en": "Duhok"
+     }
+    ]
+   },
+   {
+    "name": "need",
+    "type": "select",
+    "required": true,
+    "label": {
+     "ar": "نوع الحاجة",
+     "en": "Type of need"
+    },
+    "options": [
+     {
+      "value": "orphan",
+      "ar": "رعاية يتيم",
+      "en": "Orphan care"
+     },
+     {
+      "value": "clothing",
+      "ar": "كسوة أو مستلزمات دراسية",
+      "en": "Clothing or school supplies"
+     },
+     {
+      "value": "food",
+      "ar": "مواد غذائية",
+      "en": "Food"
+     },
+     {
+      "value": "medical",
+      "ar": "حاجة طبية",
+      "en": "Medical need"
+     },
+     {
+      "value": "other",
+      "ar": "أخرى",
+      "en": "Other"
+     }
+    ]
+   },
+   {
+    "name": "family",
+    "type": "number",
+    "max": 3,
+    "label": {
+     "ar": "عدد أفراد الأسرة",
+     "en": "Family members"
+    }
+   },
+   {
+    "name": "contactBy",
+    "type": "choice",
+    "required": true,
+    "label": {
+     "ar": "طريقة التواصل المفضّلة",
+     "en": "Preferred contact"
+    },
+    "options": [
+     {
+      "value": "whatsapp",
+      "ar": "واتساب",
+      "en": "WhatsApp"
+     },
+     {
+      "value": "call",
+      "ar": "اتصال هاتفي",
+      "en": "Phone call"
+     }
+    ]
+   },
+   {
+    "name": "details",
+    "type": "textarea",
+    "required": true,
+    "max": 2000,
+    "label": {
+     "ar": "تفاصيل الطلب",
+     "en": "Details"
+    }
+   },
+   {
+    "name": "consent",
+    "type": "consent",
+    "required": true,
+    "label": {
+     "ar": "أوافق على استخدام بياناتي لدراسة الطلب فقط، ولا تُنشر أو تُشارك مع أي جهة.",
+     "en": "I agree that my details are used only to assess this request and are not published or shared."
+    }
+   }
+  ]
+ },
+ {
+  "id": "session",
+  "phase": 2,
+  "title": {
+   "ar": "التسجيل في الجلسات التوعوية",
+   "en": "Register for awareness sessions"
+  },
+  "intro": {
+   "ar": "سجّل اهتمامك وسنتواصل معك عند تحديد موعد الجلسة القادمة.",
+   "en": "Register your interest and we will contact you when the next session is scheduled."
+  },
+  "submit": {
+   "ar": "تسجيل الاهتمام",
+   "en": "Register interest"
+  },
+  "fields": [
+   {
+    "name": "topics",
+    "type": "chips",
+    "required": true,
+    "label": {
+     "ar": "موضوع الجلسة",
+     "en": "Session topic"
+    },
+    "options": [
+     {
+      "value": "drugs",
+      "ar": "حماية الأبناء من المخدرات",
+      "en": "Protecting children from drugs"
+     },
+     {
+      "value": "women",
+      "ar": "الحقوق القانونية للمرأة",
+      "en": "Women’s legal rights"
+     },
+     {
+      "value": "parenting",
+      "ar": "التربية ورعاية اليتيم",
+      "en": "Parenting and orphan care"
+     }
+    ]
+   },
+   {
+    "name": "mode",
+    "type": "choice",
+    "required": true,
+    "label": {
+     "ar": "طريقة الحضور",
+     "en": "How you will attend"
+    },
+    "options": [
+     {
+      "value": "online",
+      "ar": "عبر الإنترنت",
+      "en": "Online"
+     },
+     {
+      "value": "inperson",
+      "ar": "حضورياً في مقر المؤسسة",
+      "en": "In person at the foundation"
+     }
+    ]
+   },
+   {
+    "name": "name",
+    "type": "text",
+    "required": true,
+    "max": 80,
+    "label": {
+     "ar": "الاسم الكامل",
+     "en": "Full name"
+    }
+   },
+   {
+    "name": "phone",
+    "type": "tel",
+    "required": true,
+    "max": 20,
+    "label": {
+     "ar": "رقم الهاتف",
+     "en": "Phone number"
+    },
+    "hint": {
+     "ar": "مثال: 07XX XXX XXXX",
+     "en": "Example: 07XX XXX XXXX"
+    }
+   },
+   {
+    "name": "attendees",
+    "type": "number",
+    "max": 2,
+    "label": {
+     "ar": "عدد الحاضرين",
+     "en": "Number attending"
+    }
+   },
+   {
+    "name": "question",
+    "type": "textarea",
+    "max": 1000,
+    "label": {
+     "ar": "سؤال تودّ طرحه (اختياري)",
+     "en": "A question you would like answered (optional)"
+    }
+   }
+  ]
+ }
+]

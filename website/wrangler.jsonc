@@ -1,0 +1,10 @@
+{
+  // Cloudflare serves the built site in dist/ as static files. There is no server code and no database.
+  "name": "wafi",
+  "compatibility_date": "2026-06-01",
+  "assets": {
+    "directory": "./dist",
+    // Inner pages such as /activities/<slug> are handled by the React app.
+    "not_found_handling": "single-page-application"
+  }
+}

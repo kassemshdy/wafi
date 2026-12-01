@@ -332,3 +332,7 @@ blockquote { margin: 1.4em 0 0; padding-inline-start: 20px; border-inline-start:
 .card--link { text-decoration: none; color: inherit; transition: border-color .15s, transform .15s; }
 .card--link:hover { border-color: var(--indigo); transform: translateY(-3px); }
 .card__more { margin-top: auto; padding-top: 6px; font-weight: 600; font-size: .9rem; color: var(--indigo); text-decoration: underline; }
+.message { font-family: inherit; background: var(--tint) !important; line-height: 1.9 !important; white-space: pre-wrap; text-align: right; }
+.sendrow { display: flex; flex-wrap: wrap; gap: 10px; }
+.sendrow .btn { cursor: pointer; font-family: inherit; }
+.linklike { background: none; border: 0; padding: 0; font: inherit; color: var(--indigo); font-weight: 600; text-decoration: underline; cursor: pointer; }
