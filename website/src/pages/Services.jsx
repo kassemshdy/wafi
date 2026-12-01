@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import Crumbs from '../components/Crumbs.jsx';
 import { useLang, useTitle } from '../i18n.jsx';
 import { FORMS } from '../forms.js';
 
@@ -9,6 +10,7 @@ export default function Services() {
     <>
       <section className="sec pagehead">
         <div className="wrap">
+          <Crumbs />
           <p className="kicker">{t({ ar: 'خدماتنا', en: 'Services' })}</p>
           <h1>{t({ ar: 'كيف نخدمك', en: 'How we can help' })}</h1>
           <p>{t({ ar: 'اختر النموذج المناسب، وسيتواصل معك فريق المؤسسة.', en: 'Choose the form that fits, and the foundation’s team will get back to you.' })}</p>

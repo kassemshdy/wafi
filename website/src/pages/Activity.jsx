@@ -1,4 +1,5 @@
 import { Link, useParams } from 'react-router-dom';
+import Crumbs from '../components/Crumbs.jsx';
 import { formatDate, useLang, useTitle } from '../i18n.jsx';
 import activities from '../data/activities.json';
 import PostCard from '../components/PostCard.jsx';
@@ -18,7 +19,7 @@ export default function Activity() {
     <>
       <section className="sec article">
         <div className="wrap wrap--narrow">
-          <p className="crumb"><Link to="/activities">{lang === 'ar' ? '→ ' : '← '}{all}</Link></p>
+          <Crumbs trail={[{ to: '/activities', label: { ar: 'كل النشاطات', en: 'All activities' } }]} />
           <article>
             <header className="article__head">
               <p className="post__meta"><time dateTime={post.d}>{formatDate(post.d, lang)}</time><span>{place}</span></p>

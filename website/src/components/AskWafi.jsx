@@ -33,16 +33,17 @@ export function findAnswers(text) {
 
 const SUGGESTED = ['what', 'programs', 'volunteer', 'help', 'contact'];
 
-const Arrow = () => (
-  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M17 17L7 7M7 7v8M7 7h8" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" /></svg>
+const Chevron = () => (
+  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" /></svg>
 );
 
 export default function AskWafi() {
   const { t } = useLang();
   const [open, setOpen] = useState(false);
   const [text, setText] = useState('');
-  const [thread, setThread] = useState([]);   // { q, item } or { q, matches } or { q, none: true }
-  const logRef = useRef(null);
+  const [openId, setOpenId] = useState(null);     // the card whose answer is showing
+  const [search, setSearch] = useState(null);     // { q, items } after a typed question
+  const [showAll, setShowAll] = useState(false);
   const inputRef = useRef(null);
   const { pathname } = useLocation();
 
@@ -58,15 +59,14 @@ export default function AskWafi() {
     if (window.matchMedia && window.matchMedia('(pointer: fine)').matches && inputRef.current) inputRef.current.focus();
     return () => { document.removeEventListener('keydown', onKey); document.documentElement.classList.remove('ask-lock'); };
   }, [open]);
-  useEffect(() => { if (logRef.current) logRef.current.scrollTop = logRef.current.scrollHeight; }, [thread]);
 
-  const answer = (item) => setThread((th) => [...th, { q: t(item.q), item }]);
-
+  // A typed question shows the matching cards, with the best match already open.
   function ask() {
     const q = text.trim();
     if (!q) return;
-    const matches = findAnswers(q);
-    setThread((th) => [...th, matches.length === 1 ? { q, item: matches[0] } : matches.length ? { q, matches } : { q, none: true }]);
+    const items = findAnswers(q);
+    setSearch({ q, items });
+    setOpenId(items.length ? items[0].id : null);
     setText('');
   }
 
@@ -78,11 +78,35 @@ export default function AskWafi() {
     setOpen(true);
   }
 
-  const fresh = thread.length === 0;
-  const cards = fresh
-    ? SUGGESTED.map((id) => faq.find((f) => f.id === id))
-    : faq.filter((f) => !thread.some((m) => m.item && m.item.id === f.id)).slice(0, 4);
+  // A card opens in place. The list is never scrolled for the visitor, except to bring the end of a
+  // newly opened answer into view when it would otherwise sit under the input bar.
+  function toggle(id, e) {
+    const card = e.currentTarget.closest('.ask__card');
+    setOpenId((cur) => (cur === id ? null : id));
+    requestAnimationFrame(() => { if (card) card.scrollIntoView({ block: 'nearest' }); });
+  }
+
   const title = t({ ar: 'اسأل وافي', en: 'Ask Wafi' });
+  const suggested = SUGGESTED.map((id) => faq.find((f) => f.id === id));
+  const cards = search ? search.items : showAll ? faq : suggested;
+
+  const Card = (it) => {
+    const isOpen = openId === it.id;
+    return (
+      <div className={'ask__card' + (isOpen ? ' ask__card--open' : '')} key={it.id}>
+        <button type="button" className="ask__cardq" aria-expanded={isOpen} aria-controls={'ask-a-' + it.id} onClick={(e) => toggle(it.id, e)}>
+          <span>{t(it.q)}</span>
+          <i aria-hidden="true"><Chevron /></i>
+        </button>
+        {isOpen && (
+          <div className="ask__carda" id={'ask-a-' + it.id}>
+            <p>{t(it.a)}</p>
+            <Link className="ask__link" to={it.link.to} onClick={() => setOpen(false)}>{t(it.link.label)}</Link>
+          </div>
+        )}
+      </div>
+    );
+  };
 
   return (
     <div className={'ask' + (open ? ' ask--open' : '')}>
@@ -95,46 +119,29 @@ export default function AskWafi() {
             </div>
             <button type="button" className="ask__close" onClick={() => setOpen(false)} aria-label={t({ ar: 'إغلاق', en: 'Close' })}>×</button>
           </header>
-          <div className="ask__log" ref={logRef} aria-live="polite">
+          <div className="ask__log" aria-live="polite">
             <div className="ask__col">
-              {fresh && (
-                <div className="ask__hero">
-                  <span className="ask__orb ask__orb--big" aria-hidden="true" />
-                  <h2>{title}</h2>
-                </div>
-              )}
-              {thread.map((m, i) => (
-                <div className="ask__turn" key={i}>
-                  <p className="ask__q">{m.q}</p>
-                  {m.item && (
-                    <div className="ask__a">
-                      <p>{t(m.item.a)}</p>
-                      <Link className="ask__link" to={m.item.link.to} onClick={() => setOpen(false)}>{t(m.item.link.label)}</Link>
-                    </div>
-                  )}
-                  {m.matches && (
-                    <div className="ask__a">
-                      <p>{t({ ar: 'هل تقصد أحد هذه الأسئلة؟', en: 'Did you mean one of these?' })}</p>
-                      <div className="ask__chips">{m.matches.map((it) => <button type="button" key={it.id} className="ask__chip" onClick={() => answer(it)}>{t(it.q)}</button>)}</div>
-                    </div>
-                  )}
-                  {m.none && (
-                    <div className="ask__a">
+              <div className="ask__hero">
+                <span className="ask__orb ask__orb--big" aria-hidden="true" />
+                <h2>{title}</h2>
+              </div>
+              {search ? (
+                <>
+                  <p className="ask__label">{t({ ar: 'سؤالك:', en: 'You asked:' })} <b>{search.q}</b></p>
+                  {!search.items.length && (
+                    <div className="ask__none">
                       <p>{t({ ar: 'لا توجد إجابة جاهزة لهذا السؤال. يمكنك إرساله إلى المؤسسة مباشرة.', en: 'There is no ready answer to that question. You can send it to the foundation directly.' })}</p>
                       <Link className="ask__link" to="/services/contact" onClick={() => setOpen(false)}>{t({ ar: 'نموذج التواصل', en: 'Contact form' })}</Link>
                     </div>
                   )}
-                </div>
-              ))}
-              <p className="ask__label">{fresh ? t({ ar: 'جرّب أن تسأل', en: 'Try asking' }) : t({ ar: 'أسئلة أخرى', en: 'Other questions' })}</p>
-              <div className="ask__cards">
-                {cards.map((it) => (
-                  <button type="button" key={it.id} className="ask__card" onClick={() => answer(it)}>
-                    <span>{t(it.q)}</span>
-                    <i aria-hidden="true"><Arrow /></i>
-                  </button>
-                ))}
-              </div>
+                </>
+              ) : (
+                <p className="ask__label">{t({ ar: 'جرّب أن تسأل', en: 'Try asking' })}</p>
+              )}
+              <div className="ask__cards">{cards.map(Card)}</div>
+              {search
+                ? <button type="button" className="ask__more" onClick={() => { setSearch(null); setOpenId(null); }}>{t({ ar: 'عرض الأسئلة المقترحة', en: 'Show suggested questions' })}</button>
+                : !showAll && <button type="button" className="ask__more" onClick={() => setShowAll(true)}>{t({ ar: 'عرض كل الأسئلة', en: 'Show all questions' })}</button>}
             </div>
           </div>
         </section>

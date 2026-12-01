@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
+import Crumbs from '../components/Crumbs.jsx';
 import { useLang, useTitle } from '../i18n.jsx';
 import { formById, sendLinks, toMessage, validate } from '../forms.js';
 import site from '../data/site.json';
@@ -137,7 +138,7 @@ export default function FormPage() {
   return (
     <section className="sec">
       <div className="wrap wrap--narrow">
-        <p className="crumb"><Link to="/services">{lang === 'ar' ? '→ ' : '← '}{t({ ar: 'كل الخدمات', en: 'All services' })}</Link></p>
+        <Crumbs trail={[{ to: '/services', label: { ar: 'كل الخدمات', en: 'All services' } }]} />
         <form className="formcard" onSubmit={onSubmit} noValidate>
           <header className="formcard__head">
             <h1>{t(form.title)}</h1>

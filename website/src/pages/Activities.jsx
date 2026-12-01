@@ -1,3 +1,4 @@
+import Crumbs from '../components/Crumbs.jsx';
 import { useLang, useTitle } from '../i18n.jsx';
 import content from '../data/content.json';
 import activities from '../data/activities.json';
@@ -10,6 +11,7 @@ export default function Activities() {
     <>
       <section className="sec pagehead">
         <div className="wrap">
+          <Crumbs />
           <p className="kicker">{t(content.list.kicker)}</p>
           <h1>{t(content.list.title)}</h1>
           <p>{t(content.list.p)}</p>
