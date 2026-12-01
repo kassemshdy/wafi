@@ -100,7 +100,9 @@ Less is known about him than about the other two. Treat everything here as the f
 | His own spelling | "Maumel aljubori \| مؤمل الجبوري" on Instagram. Other spellings in use: Moammal, Mo2ammal, Muamal. Ask him which he wants on the site. |
 | Role | Vice-president of the Wafi Foundation (نائب رئيس المؤسسة) |
 | Title | Engineer (المهندس). Field and employer unknown. |
-| Instagram | `@maumel_aljubori` (not verified) |
+| Instagram | `@maumel_aljubori` (not verified; 18.5K followers at 1 December 2026) |
+| His bio (Instagram) | مؤمل الجبوري. الشأن العام • الشباب • ريادة الأعمال. نائب رئيس مؤسسة وافي. |
+| Motto | «أؤمن أن الشباب هم صُنّاع المستقبل.» |
 
 **What the posts show.**
 
@@ -108,7 +110,9 @@ Less is known about him than about the other two. Treat everything here as the f
 - **13 April 2026:** co-author and tagged on the "حملة وافي الإغاثية" post.
 - **18 November 2026:** represented the foundation at the "مبدعات من أرض دجلة والفرات" festival, held by the Iraqi Women's Affairs section of the Ministry of Youth and Sports at the Youth City during the 2026 Jobs Fair, attended by Deputy Minister Dr. Hassan al-Hasnawi. He presented awards to the honourees at the close.
 
-**What we do not have:** a photo confirmed to be him, a biography, his age, education, his relationship to Dr. Anwar, or his responsibilities inside the foundation. The site shows a placeholder initial in place of a portrait. Do not pick a face from group photos and label it as him.
+**On the site.** He has his own section after Dr. Anwar's story (`#vice`): his role, the three interests from his bio, the two activities above, his motto and a link to his Instagram. The photo is `assets/img/muammal.jpg` (`website/public/img/muammal.jpg` in the React site), currently his Instagram profile picture at 150 px. Replace that file with a higher-resolution portrait when one is supplied; the frame fits a square or a portrait photo.
+
+**What we do not have:** a high-resolution photo, a fuller biography, his age, education, engineering field, his relationship to Dr. Anwar, or his responsibilities inside the foundation. Do not pick a face from group photos and label it as him.
 
 ## Editorial rules for the website
 
@@ -192,7 +196,7 @@ Download the images into `assets/img/posts/` (Instagram and Facebook image links
 - Dr. Anwar's academic field, career history and council term dates
 - The foundation's registration number, founding date, official mission text, full address, phone and email
 - Vector logo and brand guidelines
-- A photo, biography and preferred English spelling for Eng. Muammal
+- A high-resolution photo, fuller biography and preferred English spelling for Eng. Muammal
 - Whether Sunnaa al-Athar and Maryam Kindergarten are part of the foundation or separate
 - Programme figures: children sponsored, families reached, volunteers
 - Consent for publishing children's photos
