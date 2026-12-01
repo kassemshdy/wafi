@@ -288,3 +288,10 @@ blockquote { margin: 1.4em 0 0; padding-inline-start: 20px; border-inline-start:
 .card--link { text-decoration: none; color: inherit; transition: border-color .15s, transform .15s; }
 .card--link:hover { border-color: var(--indigo); transform: translateY(-3px); }
 .card__more { margin-top: auto; padding-top: 6px; font-weight: 600; font-size: .9rem; color: var(--indigo); text-decoration: underline; }
+
+/* vice-president */
+.deputy { display: grid; grid-template-columns: 240px 1fr; gap: clamp(24px, 5vw, 56px); align-items: start; }
+.deputy__photo { margin: 0; }
+.deputy__photo img { width: 220px; height: auto; max-height: 290px; object-fit: cover; object-position: top; border: 6px solid var(--lime); box-shadow: 14px 14px 0 var(--tint); }
+.deputy__copy { min-width: 0; }
+@media (max-width: 700px) { .deputy { grid-template-columns: 1fr; } }
