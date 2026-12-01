@@ -32,7 +32,7 @@ python3 -m http.server 8000
 | `assets/js/activities.js` | Activity data (`window.WAFI_ACTIVITIES`), newest first |
 | `assets/js/main.js` | Language switch, mobile menu, rendering of activity cards and pages |
 | `assets/css/style.css` | All styles. Brand colours are the variables at the top. |
-| `assets/img/` | Site photos. `assets/img/posts/` holds post images named by post id. `og.png` is the share image. |
+| `assets/img/` | Site photos. `assets/img/posts/` holds post images named by post id. `og.png` is the share image. `icon-*.png` and the root `favicon.ico` are the site icons. |
 | `_redirects`, `.assetsignore` | Keep `docs/`, the Markdown files and `website/` from being served publicly |
 
 **Bilingual text.** Arabic is in the HTML. English goes in a `data-en` attribute on the same element. That element must contain text only, with no child tags, because the script replaces its text.
@@ -104,6 +104,7 @@ Claude sessions have had no access to the Halyoon Cloudflare account, so deploym
 - **Do not invent facts** about the foundation or its people. Unknowns go in the open questions in `AGENTS.md`.
 - **Captions are quoted as published.** Never edit a post's text; leave the whole post out if it is unsuitable.
 - **No donation details, no partisan content** in site copy. See the editorial rules in `AGENTS.md`.
+- **Cache versions.** When an image is replaced under the same file name, raise the `?v=` number where it is referenced so browsers fetch the new file.
 - **Keep internal files private.** If a new top-level file or folder is not part of the site, add it to `_redirects` and `.assetsignore`.
 - **Commit on the branch the work belongs to** and push only when asked.
 
