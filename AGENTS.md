@@ -110,9 +110,9 @@ Less is known about him than about the other two. Treat everything here as the f
 - **13 April 2026:** co-author and tagged on the "حملة وافي الإغاثية" post.
 - **18 November 2026:** represented the foundation at the "مبدعات من أرض دجلة والفرات" festival, held by the Iraqi Women's Affairs section of the Ministry of Youth and Sports at the Youth City during the 2026 Jobs Fair, attended by Deputy Minister Dr. Hassan al-Hasnawi. He presented awards to the honourees at the close.
 
-**On the site.** He has his own section after Dr. Anwar's story (`#vice`): his role, the three interests from his bio, the two activities above, his motto and a link to his Instagram. The photo is `assets/img/muammal.jpg` (`website/public/img/muammal.jpg` in the React site), currently his Instagram profile picture at 150 px. Replace that file with a higher-resolution portrait when one is supplied; the frame fits a square or a portrait photo.
+**On the site.** He has his own section after Dr. Anwar's story (`#vice`): his role, the three interests from his bio, the two activities above, his motto and a link to his Instagram. The photo is `assets/img/muammal.jpg` (`website/public/img/muammal.jpg` in the React site), a portrait supplied by the site owner (512×640). When a file is replaced under the same name, raise the `?v=` number on its address so browsers fetch the new one.
 
-**What we do not have:** a high-resolution photo, a fuller biography, his age, education, engineering field, his relationship to Dr. Anwar, or his responsibilities inside the foundation. Do not pick a face from group photos and label it as him.
+**What we do not have:** a fuller biography, his age, education, engineering field, his relationship to Dr. Anwar, or his responsibilities inside the foundation. Do not pick a face from group photos and label it as him.
 
 ## Editorial rules for the website
 
@@ -196,7 +196,7 @@ Download the images into `assets/img/posts/` (Instagram and Facebook image links
 - Dr. Anwar's academic field, career history and council term dates
 - The foundation's registration number, founding date, official mission text, full address, phone and email
 - Vector logo and brand guidelines
-- A high-resolution photo, fuller biography and preferred English spelling for Eng. Muammal
+- A fuller biography and preferred English spelling for Eng. Muammal
 - Whether Sunnaa al-Athar and Maryam Kindergarten are part of the foundation or separate
 - Programme figures: children sponsored, families reached, volunteers
 - Consent for publishing children's photos
