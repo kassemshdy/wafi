@@ -260,16 +260,6 @@
     "ar": "مشاركة في مبادرة «أمان» لرئاسة الجمهورية",
     "en": "Participant, presidential “Aman” initiative"
    }
-  ],
-  "vp": [
-   {
-    "ar": "نائب رئيس المؤسسة:",
-    "en": "Vice-president of the foundation:"
-   },
-   {
-    "ar": "المهندس مؤمل ماجد الجبوري",
-    "en": "Eng. Muammal Majid al-Jubouri"
-   }
   ]
  },
  "legacy": {
@@ -592,5 +582,51 @@
    "ar": "نشاطات مؤسسة وافي ورئيسها الدكتورة أنوار علي فكري، كما نُشرت على الحسابات الرسمية في إنستغرام وفيسبوك.",
    "en": "Activities of the Wafi Foundation and its president, Dr. Anwar Ali Fikry, as published on the official Instagram and Facebook accounts."
   }
+ },
+ "deputy": {
+  "img": {
+   "src": "/img/muammal.jpg",
+   "w": 150,
+   "h": 150,
+   "alt": "المهندس مؤمل ماجد الجبوري"
+  },
+  "kicker": {
+   "ar": "نائب رئيس المؤسسة",
+   "en": "Vice-president"
+  },
+  "title": {
+   "ar": "المهندس مؤمل ماجد الجبوري",
+   "en": "Eng. Muammal Majid al-Jubouri"
+  },
+  "p": [
+   {
+    "ar": "المهندس مؤمل ماجد الجبوري نائب رئيس مؤسسة وافي لحقوق الإنسان والتنمية المستدامة. يهتم بالشأن العام وقضايا الشباب وريادة الأعمال.",
+    "en": "Eng. Muammal Majid al-Jubouri is the vice-president of the Wafi Foundation for Human Rights and Sustainable Development. His interests are public affairs, young people and entrepreneurship."
+   },
+   {
+    "ar": "شارك في الإعلان عن انطلاق تجمع صُنّاع الأثر التطوعي في شباط 2026، ومثّل المؤسسة في مهرجان «مبدعات من أرض دجلة والفرات» الذي أقامته وزارة الشباب والرياضة في تشرين الثاني 2026، حيث كرّم عدداً من المبدعين والمبدعات.",
+    "en": "He took part in announcing the Sunnaa al-Athar volunteer collective in February 2026, and represented the foundation at the “Creative Women of the Tigris and Euphrates” festival held by the Ministry of Youth and Sports in November 2026, where he honoured a number of creative women and men."
+   }
+  ],
+  "quote": {
+   "ar": "«أؤمن أن الشباب هم صُنّاع المستقبل.»",
+   "en": "“I believe that young people are the makers of the future.”"
+  },
+  "roles": [
+   {
+    "ar": "الشأن العام",
+    "en": "Public affairs"
+   },
+   {
+    "ar": "الشباب",
+    "en": "Young people"
+   },
+   {
+    "ar": "ريادة الأعمال",
+    "en": "Entrepreneurship"
+   }
+  ],
+  "instagram": "https://www.instagram.com/maumel_aljubori/",
+  "handle": "@maumel_aljubori"
  }
 }

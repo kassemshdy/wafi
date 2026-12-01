@@ -336,3 +336,10 @@ blockquote { margin: 1.4em 0 0; padding-inline-start: 20px; border-inline-start:
 .sendrow { display: flex; flex-wrap: wrap; gap: 10px; }
 .sendrow .btn { cursor: pointer; font-family: inherit; }
 .linklike { background: none; border: 0; padding: 0; font: inherit; color: var(--indigo); font-weight: 600; text-decoration: underline; cursor: pointer; }
+
+/* vice-president */
+.deputy { display: grid; grid-template-columns: 240px 1fr; gap: clamp(24px, 5vw, 56px); align-items: start; }
+.deputy__photo { margin: 0; }
+.deputy__photo img { width: 220px; height: auto; max-height: 290px; object-fit: cover; object-position: top; border: 6px solid var(--lime); box-shadow: 14px 14px 0 var(--tint); }
+.deputy__copy { min-width: 0; }
+@media (max-width: 700px) { .deputy { grid-template-columns: 1fr; } }

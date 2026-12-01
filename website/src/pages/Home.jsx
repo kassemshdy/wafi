@@ -70,7 +70,6 @@ export default function Home() {
             <h2>{t(c.about.title)}</h2>
             {c.about.p.map((p) => <p key={p.en}>{t(p)}</p>)}
             <ul className="roles">{c.about.roles.map((r) => <li key={r.en}>{t(r)}</li>)}</ul>
-            <p className="vp"><span>{t(c.about.vp[0])}</span> <b>{t(c.about.vp[1])}</b></p>
           </div>
         </div>
       </section>
@@ -83,6 +82,20 @@ export default function Home() {
             <h2>{t(c.legacy.title)}</h2>
             <p>{t(c.legacy.p)}</p>
             <blockquote>{t(c.legacy.quote)}</blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section className="sec" id="vice">
+        <div className="wrap deputy">
+          <figure className="deputy__photo"><Img img={c.deputy.img} /></figure>
+          <div className="deputy__copy">
+            <p className="kicker">{t(c.deputy.kicker)}</p>
+            <h2>{t(c.deputy.title)}</h2>
+            {c.deputy.p.map((p) => <p key={p.en}>{t(p)}</p>)}
+            <blockquote>{t(c.deputy.quote)}</blockquote>
+            <ul className="roles">{c.deputy.roles.map((r) => <li key={r.en}>{t(r)}</li>)}</ul>
+            <p className="more"><a className="btn btn--line" href={c.deputy.instagram} target="_blank" rel="noopener" dir="ltr">{c.deputy.handle}</a></p>
           </div>
         </div>
       </section>
